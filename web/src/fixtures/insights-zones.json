@@ -1,0 +1,30 @@
+{
+  "kind": "heartrate",
+  "zones": [
+    {
+      "min": 0,
+      "max": 125,
+      "seconds": 41000
+    },
+    {
+      "min": 125,
+      "max": 145,
+      "seconds": 98000
+    },
+    {
+      "min": 145,
+      "max": 158,
+      "seconds": 36000
+    },
+    {
+      "min": 158,
+      "max": 168,
+      "seconds": 14000
+    },
+    {
+      "min": 168,
+      "max": null,
+      "seconds": 4200
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+/*
+ * Theme tokens. Every component reads these variables; a theme is just a
+ * different set of values on <html data-theme="...">.
+ *
+ * Text:    --text, --text-muted, --text-faint
+ * Surface: --page-bg, --page-overlay, --card-bg, --card-border, --card-radius,
+ *          --card-blur, --card-shadow, --rail-bg
+ * Accent:  --accent, --accent-contrast, --accent-soft
+ * Charts:  --chart-ink (main marks), --chart-muted (secondary marks, tracks),
+ *          --fatigue (second line next to chart-ink, e.g. ATL),
+ *          --ring-from, --ring-to (gauge arc gradient)
+ * Status:  --good, --warn, --bad
+ * Sports:  --sport-run, --sport-ride, --sport-swim, --sport-strength, --sport-other
+ * Type:    --font-body, --font-display, --headline-strong, --headline-light
+ */
+
+:root,
+[data-theme='glass'] {
+  color-scheme: dark;
+  --page-bg: #0b1226 url('../assets/landscape.svg') center / cover no-repeat fixed;
+  --page-overlay: linear-gradient(180deg, rgba(6, 9, 20, 0.35), rgba(6, 9, 20, 0.55));
+  --card-bg: rgba(14, 18, 32, 0.52);
+  --card-border: rgba(255, 255, 255, 0.14);
+  --card-radius: 18px;
+  --card-blur: 22px;
+  --card-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  --rail-bg: rgba(10, 13, 24, 0.55);
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.74);
+  --text-faint: rgba(255, 255, 255, 0.6);
+  --accent: #4f5ff0;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(79, 95, 240, 0.24);
+  --chart-ink: #ffffff;
+  --chart-muted: rgba(255, 255, 255, 0.28);
+  --ring-from: #7c8cff;
+  --ring-to: #ff9f7a;
+  --fatigue: #ff9f7a;
+  --good: #34d399;
+  --warn: #fbbf24;
+  --bad: #f87171;
+  --sport-run: #338ced;
+  --sport-ride: #e76624;
+  --sport-swim: #00a888;
+  --sport-strength: #d28e05;
+  --sport-other: #e24d8b;
+  --font-body: 'Inter', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --font-display: 'Inter Display', 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+  --headline-strong: 650;
+  --headline-light: 400;
+  --headline-light-color: rgba(255, 255, 255, 0.62);
+}
+
+[data-theme='calm'] {
+  color-scheme: light;
+  --page-bg: radial-gradient(1200px 700px at 80% -10%, #dfe9e4 0%, transparent 60%),
+    radial-gradient(900px 600px at -10% 110%, #e9e4f0 0%, transparent 60%), #f3f5f2;
+  --page-overlay: none;
+  --card-bg: rgba(255, 255, 255, 0.72);
+  --card-border: rgba(31, 42, 39, 0.08);
+  --card-radius: 22px;
+  --card-blur: 14px;
+  --card-shadow: 0 6px 30px rgba(40, 60, 55, 0.08);
+  --rail-bg: rgba(255, 255, 255, 0.7);
+  --text: #1c2724;
+  --text-muted: #4a5a55;
+  --text-faint: #5e6d68;
+  --accent: #3f6f5f;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(63, 111, 95, 0.14);
+  --chart-ink: #2d4a41;
+  --chart-muted: rgba(45, 74, 65, 0.2);
+  --ring-from: #5f9c86;
+  --ring-to: #a7c7b9;
+  --fatigue: #b4652f;
+  --good: #1f7a4c;
+  --warn: #9a6a00;
+  --bad: #b3261e;
+  --sport-run: #257de0;
+  --sport-ride: #f47230;
+  --sport-swim: #00b894;
+  --sport-strength: #f2a600;
+  --sport-other: #ee7fac;
+  --headline-strong: 600;
+  --headline-light: 400;
+  --headline-light-color: #6b7a75;
+}
+
+[data-theme='editorial'] {
+  color-scheme: light;
+  --page-bg: #f3eee4;
+  --page-overlay: none;
+  --card-bg: #fbf8f1;
+  --card-border: #d9cfbd;
+  --card-radius: 4px;
+  --card-blur: 0px;
+  --card-shadow: none;
+  --rail-bg: #efe8da;
+  --text: #1b1a17;
+  --text-muted: #4d473d;
+  --text-faint: #6a6254;
+  --accent: #a63a24;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(166, 58, 36, 0.1);
+  --chart-ink: #1b1a17;
+  --chart-muted: rgba(27, 26, 23, 0.18);
+  --ring-from: #a63a24;
+  --ring-to: #1b1a17;
+  --fatigue: #a63a24;
+  --good: #2e6b3a;
+  --warn: #8a5a00;
+  --bad: #a63a24;
+  --sport-run: #257de0;
+  --sport-ride: #f47230;
+  --sport-swim: #00b894;
+  --sport-strength: #f2a600;
+  --sport-other: #ee7fac;
+  --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --headline-strong: 700;
+  --headline-light: 400;
+  --headline-light-color: #6a6254;
+}
+
+[data-theme='night'] {
+  color-scheme: dark;
+  --page-bg: #000000;
+  --page-overlay: none;
+  --card-bg: #0a0a0a;
+  --card-border: #2a2a2a;
+  --card-radius: 14px;
+  --card-blur: 0px;
+  --card-shadow: none;
+  --rail-bg: #050505;
+  --text: #ffffff;
+  --text-muted: #d4d4d4;
+  --text-faint: #a3a3a3;
+  --accent: #8ab4ff;
+  --accent-contrast: #000000;
+  --accent-soft: rgba(138, 180, 255, 0.18);
+  --chart-ink: #ffffff;
+  --chart-muted: #3a3a3a;
+  --ring-from: #8ab4ff;
+  --ring-to: #ffffff;
+  --fatigue: #8ab4ff;
+  --good: #4ade80;
+  --warn: #facc15;
+  --bad: #f87171;
+  --headline-light-color: #a3a3a3;
+}
+
+[data-theme='kinetic'] {
+  color-scheme: dark;
+  --page-bg: radial-gradient(800px 500px at 15% 10%, rgba(255, 77, 46, 0.35), transparent 60%),
+    radial-gradient(700px 500px at 90% 30%, rgba(124, 58, 237, 0.4), transparent 60%),
+    radial-gradient(900px 600px at 50% 110%, rgba(198, 255, 61, 0.18), transparent 60%), #0d0a1c;
+  --page-overlay: none;
+  --card-bg: rgba(255, 255, 255, 0.06);
+  --card-border: rgba(255, 255, 255, 0.12);
+  --card-radius: 20px;
+  --card-blur: 18px;
+  --card-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+  --rail-bg: rgba(255, 255, 255, 0.05);
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.78);
+  --text-faint: rgba(255, 255, 255, 0.62);
+  --accent: #c6ff3d;
+  --accent-contrast: #0d0a1c;
+  --accent-soft: rgba(198, 255, 61, 0.16);
+  --chart-ink: #c6ff3d;
+  --chart-muted: rgba(255, 255, 255, 0.22);
+  --ring-from: #ff4d2e;
+  --ring-to: #c6ff3d;
+  --fatigue: #ff6a4d;
+  --good: #c6ff3d;
+  --warn: #ffb020;
+  --bad: #ff5d5d;
+  --headline-strong: 800;
+  --headline-light: 500;
+  --headline-light-color: rgba(255, 255, 255, 0.6);
+}

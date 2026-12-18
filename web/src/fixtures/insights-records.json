@@ -1,0 +1,33 @@
+[
+  {
+    "name": "1 mile",
+    "distanceM": 1609,
+    "elapsedTimeS": 352,
+    "activityId": 16400000193,
+    "startDate": "2026-12-13T12:30:00Z",
+    "prRank": 1
+  },
+  {
+    "name": "5k",
+    "distanceM": 5000,
+    "elapsedTimeS": 1188,
+    "activityId": 16400000193,
+    "startDate": "2026-12-13T12:30:00Z",
+    "prRank": 2
+  },
+  {
+    "name": "10k",
+    "distanceM": 10000,
+    "elapsedTimeS": 2490,
+    "activityId": 16400000193,
+    "startDate": "2026-12-13T12:30:00Z"
+  },
+  {
+    "name": "Half-Marathon",
+    "distanceM": 21097,
+    "elapsedTimeS": 5980,
+    "activityId": 16400000193,
+    "startDate": "2026-12-13T12:30:00Z",
+    "prRank": 1
+  }
+]

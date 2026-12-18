@@ -1,0 +1,38 @@
+[
+  {
+    "distanceName": "5k",
+    "distanceM": 5000,
+    "predictedTimeS": 1170,
+    "basedOn": {
+      "activityId": 16400000193,
+      "effortName": "Half-Marathon"
+    }
+  },
+  {
+    "distanceName": "10k",
+    "distanceM": 10000,
+    "predictedTimeS": 2440,
+    "basedOn": {
+      "activityId": 16400000193,
+      "effortName": "Half-Marathon"
+    }
+  },
+  {
+    "distanceName": "Half Marathon",
+    "distanceM": 21097,
+    "predictedTimeS": 6006,
+    "basedOn": {
+      "activityId": 16400000193,
+      "effortName": "Half-Marathon"
+    }
+  },
+  {
+    "distanceName": "Marathon",
+    "distanceM": 42195,
+    "predictedTimeS": 13311,
+    "basedOn": {
+      "activityId": 16400000193,
+      "effortName": "Half-Marathon"
+    }
+  }
+]

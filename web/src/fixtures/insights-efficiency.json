@@ -1,0 +1,50 @@
+[
+  {
+    "weekStart": "2026-09-28",
+    "efficiencyFactor": 1.412
+  },
+  {
+    "weekStart": "2026-10-05",
+    "efficiencyFactor": 1.436
+  },
+  {
+    "weekStart": "2026-10-12",
+    "efficiencyFactor": 1.439
+  },
+  {
+    "weekStart": "2026-10-19",
+    "efficiencyFactor": 1.436
+  },
+  {
+    "weekStart": "2026-10-26",
+    "efficiencyFactor": 1.449
+  },
+  {
+    "weekStart": "2026-11-02",
+    "efficiencyFactor": 1.477
+  },
+  {
+    "weekStart": "2026-11-09",
+    "efficiencyFactor": 1.485
+  },
+  {
+    "weekStart": "2026-11-16",
+    "efficiencyFactor": 1.52
+  },
+  {
+    "weekStart": "2026-11-23",
+    "efficiencyFactor": 1.5
+  },
+  {
+    "weekStart": "2026-11-30",
+    "efficiencyFactor": 1.513
+  },
+  {
+    "weekStart": "2026-12-07",
+    "efficiencyFactor": 1.524
+  },
+  {
+    "weekStart": "2026-12-14",
+    "efficiencyFactor": 1.543
+  }
+]
