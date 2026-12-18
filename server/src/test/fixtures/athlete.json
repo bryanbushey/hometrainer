@@ -1,0 +1,27 @@
+{
+  "id": 12345678,
+  "username": null,
+  "resource_state": 3,
+  "firstname": "Test",
+  "lastname": "Athlete",
+  "city": "Boulder",
+  "state": "Colorado",
+  "country": "United States",
+  "sex": "M",
+  "premium": true,
+  "summit": true,
+  "created_at": "2015-03-01T12:00:00Z",
+  "updated_at": "2026-12-01T12:00:00Z",
+  "profile_medium": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/12345678/medium.jpg",
+  "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/12345678/large.jpg",
+  "measurement_preference": "feet",
+  "ftp": 226,
+  "weight": 79.3,
+  "bikes": [
+    { "id": "b1001", "primary": true, "name": "Canyon Speedmax", "nickname": "TT bike", "resource_state": 2, "retired": false, "distance": 4123456.0, "converted_distance": 2562.2 }
+  ],
+  "shoes": [
+    { "id": "g2001", "primary": true, "name": "Nike Pegasus 41", "nickname": "", "resource_state": 2, "retired": false, "distance": 612345.0, "converted_distance": 380.5 },
+    { "id": "g2002", "primary": false, "name": "Saucony Endorphin Speed 4", "nickname": "", "resource_state": 2, "retired": false, "distance": 201234.0, "converted_distance": 125.0 }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "time": { "data": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], "series_type": "distance", "original_size": 10, "resolution": "high" },
+  "distance": { "data": [0, 3.1, 6.3, 9.5, 12.8, 16.0, 19.3, 22.5, 25.8, 29.0], "series_type": "distance", "original_size": 10, "resolution": "high" },
+  "latlng": { "data": [[40.015, -105.27], [40.01502, -105.27003], [40.01505, -105.27006], [40.01507, -105.27009], [40.0151, -105.27012], [40.01512, -105.27015], [40.01515, -105.27018], [40.01517, -105.27021], [40.0152, -105.27024], [40.01522, -105.27027]], "series_type": "distance", "original_size": 10, "resolution": "high" },
+  "altitude": { "data": [1610.2, 1610.2, 1610.4, 1610.6, 1610.6, 1610.8, 1611.0, 1611.2, 1611.2, 1611.4], "series_type": "distance", "original_size": 10, "resolution": "high" },
+  "velocity_smooth": { "data": [0, 3.1, 3.15, 3.17, 3.2, 3.2, 3.22, 3.22, 3.24, 3.24], "series_type": "distance", "original_size": 10, "resolution": "high" },
+  "heartrate": { "data": [92, 95, 99, 104, 110, 116, 121, 125, 128, 131], "series_type": "distance", "original_size": 10, "resolution": "high" },
+  "cadence": { "data": [0, 82, 84, 85, 86, 86, 87, 87, 86, 87], "series_type": "distance", "original_size": 10, "resolution": "high" },
+  "moving": { "data": [false, true, true, true, true, true, true, true, true, true], "series_type": "distance", "original_size": 10, "resolution": "high" },
+  "grade_smooth": { "data": [0, 0, 0.6, 0.6, 0.0, 0.6, 0.6, 0.6, 0.0, 0.6], "series_type": "distance", "original_size": 10, "resolution": "high" }
+}
