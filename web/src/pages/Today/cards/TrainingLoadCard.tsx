@@ -4,7 +4,7 @@ import { monthDay, signed } from '@/lib/format';
 
 const series = [
   { key: 'ctl', name: 'Fitness (CTL)', color: 'var(--chart-ink)' },
-  { key: 'atl', name: 'Fatigue (ATL)', color: 'var(--ring-to)', dashed: true },
+  { key: 'atl', name: 'Fatigue (ATL)', color: 'var(--fatigue)', dashed: true },
 ];
 
 export function TrainingLoadCard({ series: data, today, className }: { series?: DailyLoad[]; today: TodayView; className?: string }) {

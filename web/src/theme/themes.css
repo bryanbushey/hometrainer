@@ -7,6 +7,7 @@
  *          --card-blur, --card-shadow, --rail-bg
  * Accent:  --accent, --accent-contrast, --accent-soft
  * Charts:  --chart-ink (main marks), --chart-muted (secondary marks, tracks),
+ *          --fatigue (second line next to chart-ink, e.g. ATL),
  *          --ring-from, --ring-to (gauge arc gradient)
  * Status:  --good, --warn, --bad
  * Sports:  --sport-run, --sport-ride, --sport-swim, --sport-strength, --sport-other
@@ -27,13 +28,14 @@
   --text: #ffffff;
   --text-muted: rgba(255, 255, 255, 0.74);
   --text-faint: rgba(255, 255, 255, 0.6);
-  --accent: #5b6cff;
+  --accent: #4f5ff0;
   --accent-contrast: #ffffff;
-  --accent-soft: rgba(91, 108, 255, 0.22);
+  --accent-soft: rgba(79, 95, 240, 0.24);
   --chart-ink: #ffffff;
   --chart-muted: rgba(255, 255, 255, 0.28);
   --ring-from: #7c8cff;
   --ring-to: #ff9f7a;
+  --fatigue: #ff9f7a;
   --good: #34d399;
   --warn: #fbbf24;
   --bad: #f87171;
@@ -70,6 +72,7 @@
   --chart-muted: rgba(45, 74, 65, 0.2);
   --ring-from: #5f9c86;
   --ring-to: #a7c7b9;
+  --fatigue: #b4652f;
   --good: #1f7a4c;
   --warn: #9a6a00;
   --bad: #b3261e;
@@ -103,6 +106,7 @@
   --chart-muted: rgba(27, 26, 23, 0.18);
   --ring-from: #a63a24;
   --ring-to: #1b1a17;
+  --fatigue: #a63a24;
   --good: #2e6b3a;
   --warn: #8a5a00;
   --bad: #a63a24;
@@ -137,6 +141,7 @@
   --chart-muted: #3a3a3a;
   --ring-from: #8ab4ff;
   --ring-to: #ffffff;
+  --fatigue: #8ab4ff;
   --good: #4ade80;
   --warn: #facc15;
   --bad: #f87171;
@@ -165,6 +170,7 @@
   --chart-muted: rgba(255, 255, 255, 0.22);
   --ring-from: #ff4d2e;
   --ring-to: #c6ff3d;
+  --fatigue: #ff6a4d;
   --good: #c6ff3d;
   --warn: #ffb020;
   --bad: #ff5d5d;
