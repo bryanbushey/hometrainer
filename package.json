@@ -1,0 +1,9 @@
+{
+  "name": "hometrainer",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Self-hosted training dashboard for your own Strava data. Runs on Windows, macOS and Linux.",
+  "workspaces": ["packages/*", "server", "web"],
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}
