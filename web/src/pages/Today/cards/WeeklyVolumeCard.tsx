@@ -13,12 +13,13 @@ export function WeeklyVolumeCard({ today, className }: { today: TodayView; class
   return (
     <GlassCard
       label="Weekly volume"
-      chip={<Chip>This week</Chip>}
+      chip={<Chip>Since Monday</Chip>}
       hero={hours(w.total.movingTimeS)}
       unit="hrs"
       sub={`${distanceText(w.total.distanceM, units)} · ${w.total.count} session${w.total.count === 1 ? '' : 's'}`}
       className={className}
     >
+      <p className="mb-1 text-xs text-ink-faint">Daily load, last 7 days</p>
       <BarSpark
         data={today.last7Days}
         valueKey="load"

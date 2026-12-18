@@ -24,7 +24,7 @@ export function AppShell() {
       </a>
       <Rail />
       <div className="mx-auto max-w-[1480px] px-4 pb-28 pt-4 md:pl-28 md:pr-8 md:pb-10 md:pt-6">
-        <div className="mb-6 flex items-center justify-end gap-2">
+        <div className="mb-6 flex flex-wrap items-center justify-end gap-2">
           <DemoChip />
           <ThemeSwitcher />
         </div>
