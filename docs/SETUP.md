@@ -10,11 +10,11 @@ Hometrainer runs on your computer. You connect it to Strava through **your own**
 
 Pick one:
 
-- **Download a release (easiest).** On the GitHub page, open **Releases**, download `hometrainer-<version>-windows-x64.zip`, right-click it, choose **Extract All…**, and extract to a folder like `C:\Hometrainer`.
+- **Download a zip (easiest).** On the GitHub page click **Code → Download ZIP**, right-click it, choose **Extract All…**, and extract to a folder like `C:\Hometrainer`.
 - **Clone with Git.** In PowerShell:
   ```powershell
   cd C:\
-  git clone https://github.com/BryanSRS/hometrainer.git Hometrainer
+  git clone --branch main https://github.com/bryanbushey/HomeTrainer.git Hometrainer
   ```
 
 > Put it somewhere **outside OneDrive** (so not in Documents or Desktop if those are backed up by OneDrive). `C:\Hometrainer` is a good choice. See [OneDrive](#onedrive-dropbox-and-other-synced-folders) below for why.
@@ -86,7 +86,7 @@ Open **Settings** from the left rail (gear icon).
 ## macOS and Linux
 
 ```bash
-git clone https://github.com/BryanSRS/hometrainer.git
+git clone --branch main https://github.com/bryanbushey/HomeTrainer.git hometrainer
 cd hometrainer
 ./scripts/setup.sh      # needs Node.js 22.13+ (https://nodejs.org, brew install node, or nvm install --lts)
 ./scripts/start.sh      # opens http://localhost:4100

@@ -9,3 +9,7 @@ data/
 *.log
 .DS_Store
 Thumbs.db
+.env.*
+!.env.example
+*.sqlite-wal
+*.sqlite-shm
