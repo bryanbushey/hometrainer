@@ -32,7 +32,8 @@ function rowsFrom(s: ActivityStreams, a: Activity, units: Units): { rows: Row[];
   for (let i = 0; i < n; i++) {
     const r: Row = { x: xIsDistance ? +(dist![i] / conv).toFixed(3) : +(time[i] / 60).toFixed(2) };
     if (hr) r.hr = hr[i];
-    if (vel && a.distanceM > 0 && vel[i] > 0.5) {
+    // Pool swims stream noisy speeds; nobody swims faster than ~2.2 m/s (under 0:42 /100 m), so drop those.
+    if (vel && a.distanceM > 0 && vel[i] > 0.5 && !(swim && vel[i] > 2.2)) {
       if (a.sportGroup === 'ride') r.speed = Number(speed(vel[i], units));
       else r.pace = paceDist / vel[i] / 60; // minutes per unit (per 100 for swims)
     }
