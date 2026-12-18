@@ -222,3 +222,4 @@ Wave 1 runs in parallel: A, B, C1, D. Wave 2 starts once C1's shell is merged (a
 _Add a line per change to `packages/shared`: date, workstream, what changed._
 - 2026-12-18, C3: `PlannedSession` gains optional `kind`, `matchedBy`, `intensity`.
 - 2026-12-18, A: no type changes. Server plugin interface is `PluginContext` in `server/src/context.ts`; `activities` also has nullable `load_method` for B.
+- 2026-12-18, D: added `SetupStatus`, `SetupCredentialsRequest`, `CredentialCheck`, `SetupCredentialsResult`, `SetupInfo` (all new types; `GET /api/setup/status` keeps `hasCredentials` and `connected` and adds optional fields).

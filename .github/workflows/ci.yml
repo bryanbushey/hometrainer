@@ -1,0 +1,99 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: ${{ matrix.os }} / Node ${{ matrix.node }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+        node: ['22.13']
+        include:
+          - os: ubuntu-latest
+            node: '24'
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ matrix.node }}
+          cache: ${{ hashFiles('package-lock.json') != '' && 'npm' || '' }}
+
+      - name: Install
+        shell: bash
+        run: |
+          if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+
+      - name: Typecheck
+        run: npm run typecheck --if-present
+
+      - name: Test
+        run: npm test --if-present
+
+      - name: Build
+        run: npm run build --if-present
+
+      # Start the built app the way users do (scripts/start.ps1 on both OSes)
+      # and check the first-run endpoints answer.
+      - name: Smoke test
+        shell: pwsh
+        run: |
+          if (-not (Test-Path server/src/main.ts)) { Write-Host "No server yet, skipping smoke test."; exit 0 }
+          $root = (Get-Location).Path
+          $env:DATA_DIR = Join-Path $root 'ci-data'
+          $job = Start-Job -ScriptBlock { param($r) & (Join-Path $r 'scripts/start.ps1') -NoBrowser -LogDir (Join-Path $r 'ci-data/logs') } -ArgumentList $root
+          $ok = $false
+          for ($i = 0; $i -lt 60 -and -not $ok; $i++) {
+            Start-Sleep -Seconds 1
+            try { $ok = (Invoke-RestMethod http://localhost:4100/api/health -TimeoutSec 2).ok } catch { }
+          }
+          if (-not $ok) {
+            Receive-Job $job
+            Get-ChildItem ci-data/logs -ErrorAction SilentlyContinue | ForEach-Object { Write-Host "--- $($_.Name)"; Get-Content $_.FullName }
+            throw 'Server did not answer /api/health within 60 s'
+          }
+          $status = Invoke-RestMethod http://localhost:4100/api/setup/status
+          if ($status.hasCredentials -ne $false) { throw "Expected a fresh install, got: $($status | ConvertTo-Json)" }
+          if (Test-Path web/dist/index.html) {
+            $index = Invoke-WebRequest http://localhost:4100/ -UseBasicParsing
+            if ($index.StatusCode -ne 200) { throw "Web app not served: $($index.StatusCode)" }
+          }
+          Write-Host "Smoke test passed."
+          Get-Process node -ErrorAction SilentlyContinue | Stop-Process -Force
+          Stop-Job $job -ErrorAction SilentlyContinue
+
+  scripts:
+    name: Lint setup scripts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: ShellCheck
+        run: shellcheck scripts/*.sh
+      - name: PowerShell syntax and analyzer
+        shell: pwsh
+        run: |
+          $failed = $false
+          foreach ($f in Get-ChildItem scripts -Filter *.ps1) {
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($f.FullName, [ref]$null, [ref]$errors) | Out-Null
+            if ($errors) { $failed = $true; $errors | ForEach-Object { Write-Host "$($f.Name):$($_.Extent.StartLineNumber) $($_.Message)" } }
+            if ((Get-Content $f.FullName -Raw) -match '[^\x00-\x7F]') { $failed = $true; Write-Host "$($f.Name): non-ASCII characters break Windows PowerShell 5.1" }
+          }
+          Install-Module PSScriptAnalyzer -Force -Scope CurrentUser
+          $issues = Invoke-ScriptAnalyzer -Path scripts -Severity Error
+          if ($issues) { $failed = $true; $issues | Format-Table -AutoSize | Out-String | Write-Host }
+          if ($failed) { exit 1 }

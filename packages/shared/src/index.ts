@@ -189,3 +189,54 @@ export interface TodayView {
   nextRace?: RaceGoal & { daysOut: number };
   streakDays: number;
 }
+
+/* ---------- First-run setup (workstream D) ---------- */
+
+/** GET /api/setup/status */
+export interface SetupStatus {
+  hasCredentials: boolean;
+  connected: boolean;
+  /** Where the credentials come from: .env/environment wins over DATA_DIR/config.json. */
+  credentialsSource?: 'env' | 'file';
+  clientId?: string;
+  /** Secret with all but the last 4 characters hidden. */
+  clientSecretMasked?: string;
+  /** What to type into "Authorization Callback Domain" on strava.com/settings/api. */
+  callbackDomain: string;
+  /** The URL Strava redirects back to after sign-in. */
+  redirectUri: string;
+  /** The address the user should open the app on (OAuth needs localhost, not 127.0.0.1). */
+  appUrl: string;
+}
+
+/** POST /api/setup/credentials and POST /api/setup/test */
+export interface SetupCredentialsRequest {
+  clientId: string;
+  clientSecret: string;
+  /** Check the keys with Strava before saving. Default true. */
+  verify?: boolean;
+}
+
+export interface CredentialCheck {
+  result: 'ok' | 'invalid_client_id' | 'invalid_client_secret' | 'unreachable' | 'unknown';
+  message: string;
+}
+
+/** Response of POST /api/setup/credentials and POST /api/setup/test */
+export interface SetupCredentialsResult {
+  saved: boolean;
+  check?: CredentialCheck;
+  status: SetupStatus;
+}
+
+/** GET /api/setup/info: shown on the Settings page under "Data". */
+export interface SetupInfo {
+  version: string;
+  dataDir: string;
+  dbPath: string;
+  dbSizeBytes?: number;
+  configPath: string;
+  nodeVersion: string;
+  platform: string;
+  warnings: string[];
+}
