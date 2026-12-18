@@ -1,0 +1,12 @@
+{
+  "token_type": "Bearer",
+  "expires_at": 1797638400,
+  "expires_in": 21600,
+  "refresh_token": "refresh-abc",
+  "access_token": "access-abc",
+  "athlete": {
+    "id": 12345678, "resource_state": 2, "firstname": "Test", "lastname": "Athlete",
+    "profile": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/12345678/large.jpg",
+    "profile_medium": "https://dgalywyr863hv.cloudfront.net/pictures/athletes/12345678/medium.jpg"
+  }
+}

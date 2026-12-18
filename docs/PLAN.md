@@ -76,7 +76,7 @@ hometrainer/
 
 ### Stack
 - **Runtime:** Node.js 22 LTS or newer (one installer on Windows, no compiler needed). TypeScript everywhere.
-- **Server:** Fastify, `tsx` for dev, built to plain JS for start.
+- **Server:** Fastify, run with `tsx` in both dev and start (no compile step, so workspace packages can ship TypeScript source; `npm run build` type-checks the server).
 - **Database:** SQLite through Node's built-in `node:sqlite` (needs Node >= 22.13). No native module to compile on Windows. Database file lives in `DATA_DIR` (default `./data/hometrainer.sqlite`).
 - **Web:** React + Vite + TypeScript, Tailwind CSS, Recharts for charts, TanStack Query for data, React Router. Routes drawn as SVG from the encoded polyline (no map tiles, no API keys).
 - **One process in production:** the server serves the built web app and the API on `http://localhost:4100`.
@@ -221,3 +221,4 @@ Wave 1 runs in parallel: A, B, C1, D. Wave 2 starts once C1's shell is merged (a
 ## Contract changes
 _Add a line per change to `packages/shared`: date, workstream, what changed._
 - 2026-12-18, C3: `PlannedSession` gains optional `kind`, `matchedBy`, `intensity`.
+- 2026-12-18, A: no type changes. Server plugin interface is `PluginContext` in `server/src/context.ts`; `activities` also has nullable `load_method` for B.

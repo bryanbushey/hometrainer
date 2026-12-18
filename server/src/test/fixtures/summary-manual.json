@@ -1,0 +1,23 @@
+{
+  "resource_state": 2,
+  "athlete": { "id": 12345678, "resource_state": 1 },
+  "name": "Gym: lower body",
+  "distance": 0.0,
+  "moving_time": 3600,
+  "elapsed_time": 3600,
+  "total_elevation_gain": 0,
+  "type": "WeightTraining",
+  "sport_type": "WeightTraining",
+  "id": 16012345002,
+  "start_date": "2026-12-14T23:00:00Z",
+  "start_date_local": "2026-12-14T16:00:00Z",
+  "timezone": "(GMT-07:00) America/Denver",
+  "map": { "id": "a16012345002", "summary_polyline": null, "resource_state": 2 },
+  "trainer": false,
+  "commute": false,
+  "manual": true,
+  "gear_id": null,
+  "average_speed": 0,
+  "max_speed": 0,
+  "has_heartrate": false
+}

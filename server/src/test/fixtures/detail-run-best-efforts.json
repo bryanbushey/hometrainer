@@ -1,0 +1,7 @@
+[
+  { "id": 1, "resource_state": 2, "name": "400m", "elapsed_time": 98, "moving_time": 98, "start_date": "2026-12-13T15:40:02Z", "start_date_local": "2026-12-13T08:40:02Z", "distance": 400, "pr_rank": null },
+  { "id": 2, "resource_state": 2, "name": "1 mile", "elapsed_time": 441, "moving_time": 441, "start_date": "2026-12-13T15:33:19Z", "start_date_local": "2026-12-13T08:33:19Z", "distance": 1609, "pr_rank": null },
+  { "id": 3, "resource_state": 2, "name": "5k", "elapsed_time": 1442, "moving_time": 1442, "start_date": "2026-12-13T15:20:11Z", "start_date_local": "2026-12-13T08:20:11Z", "distance": 5000, "pr_rank": 2 },
+  { "id": 4, "resource_state": 2, "name": "10k", "elapsed_time": 3010, "moving_time": 3010, "start_date": "2026-12-13T14:52:44Z", "start_date_local": "2026-12-13T07:52:44Z", "distance": 10000, "pr_rank": null },
+  { "id": 5, "resource_state": 2, "name": "Half-Marathon", "elapsed_time": 6601, "moving_time": 6488, "start_date": "2026-12-13T14:02:11Z", "start_date_local": "2026-12-13T07:02:11Z", "distance": 21097, "pr_rank": 1 }
+]

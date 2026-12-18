@@ -4,6 +4,19 @@
   "private": true,
   "description": "Self-hosted training dashboard for your own Strava data. Runs on Windows, macOS and Linux.",
   "workspaces": ["packages/*", "server", "web"],
-  "engines": { "node": ">=22" },
-  "license": "MIT"
+  "engines": { "node": ">=22.13" },
+  "license": "MIT",
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c blue,magenta \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "start": "npm run start -w server",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3"
+  }
 }

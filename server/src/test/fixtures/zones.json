@@ -1,0 +1,15 @@
+{
+  "heart_rate": {
+    "custom_zones": true,
+    "zones": [
+      { "min": 0, "max": 128 }, { "min": 128, "max": 148 }, { "min": 148, "max": 160 },
+      { "min": 160, "max": 172 }, { "min": 172, "max": -1 }
+    ]
+  },
+  "power": {
+    "zones": [
+      { "min": 0, "max": 124 }, { "min": 125, "max": 169 }, { "min": 170, "max": 203 }, { "min": 204, "max": 237 },
+      { "min": 238, "max": 271 }, { "min": 272, "max": 339 }, { "min": 340, "max": -1 }
+    ]
+  }
+}
