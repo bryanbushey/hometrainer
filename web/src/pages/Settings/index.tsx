@@ -62,12 +62,14 @@ export default function SettingsPage() {
     return () => window.clearInterval(t);
   }, [sync, loadSync]);
 
-  async function saveSettings(next: AthleteSettings) {
+  async function saveSettings(patch: Partial<AthleteSettings>) {
     const prev = settings;
+    const next = { ...DEFAULT_SETTINGS, ...settings, ...patch };
     setSettings(next);
     announce(next);
     try {
-      const saved = await appApi.saveSettings(next);
+      // Only the changed fields: sending the whole object would pin derived defaults.
+      const saved = await appApi.saveSettings(patch);
       const merged = { ...next, ...saved };
       setSettings(merged);
       announce(merged);
@@ -252,7 +254,7 @@ function toForm(s: AthleteSettings) {
   };
 }
 
-function ThresholdsCard(props: { settings: AthleteSettings; onSave: (s: AthleteSettings) => Promise<void> }) {
+function ThresholdsCard(props: { settings: AthleteSettings; onSave: (s: Partial<AthleteSettings>) => Promise<void> }) {
   const { settings } = props;
   const units = settings.units;
   const [form, setForm] = useState(() => toForm(settings));
@@ -289,7 +291,7 @@ function ThresholdsCard(props: { settings: AthleteSettings; onSave: (s: AthleteS
     setBusy(true);
     setMsg(undefined);
     try {
-      await props.onSave({ ...settings, maxHr, restingHr, lthr, ftpWatts, thresholdPaceSecPerKm: pace, swimCssSecPer100m: css });
+      await props.onSave({ maxHr: maxHr ?? null, restingHr: restingHr ?? null, lthr: lthr ?? null, ftpWatts: ftpWatts ?? null, thresholdPaceSecPerKm: pace ?? null, swimCssSecPer100m: css ?? null } as unknown as Partial<AthleteSettings>);
       setMsg({ tone: 'good', text: 'Saved. Training load and zones will be recalculated.' });
     } catch (err) {
       setMsg({ tone: 'bad', text: errorText(err) });
@@ -320,11 +322,11 @@ function ThresholdsCard(props: { settings: AthleteSettings; onSave: (s: AthleteS
 
 }
 
-function DisplayCard(props: { settings: AthleteSettings; onSave: (s: AthleteSettings) => Promise<void> }) {
+function DisplayCard(props: { settings: AthleteSettings; onSave: (s: Partial<AthleteSettings>) => Promise<void> }) {
   const [err, setErr] = useState<string>();
   const save = (patch: Partial<AthleteSettings>) => {
     setErr(undefined);
-    props.onSave({ ...props.settings, ...patch }).catch((e) => setErr(errorText(e)));
+    props.onSave(patch).catch((e) => setErr(errorText(e)));
   };
   return (
     <Card label="Display">

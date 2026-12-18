@@ -54,7 +54,7 @@ export function ZonesCard(props: { settings: AthleteSettings | undefined; units:
     const bad = Object.entries(out).find(([, v]) => Number.isNaN(v));
     if (bad) return setError(`Check ${rows.find((r) => r.key === bad[0])?.label}.`);
     if (!settings) return setError('Settings have not loaded yet.');
-    save.mutate({ ...settings, ...out }, { onSuccess: () => setEditing(false), onError: (e) => setError(errorText(e)) });
+    save.mutate(out, { onSuccess: () => setEditing(false), onError: (e) => setError(errorText(e)) });
   };
 
   return (

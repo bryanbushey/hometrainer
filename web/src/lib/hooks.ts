@@ -43,10 +43,9 @@ export const useSettings = () =>
 export function useUpdateSettings() {
   const qc = useQueryClient();
   return useMutation({
-    mutationFn: (patch: Partial<AthleteSettings>) => {
-      const current = qc.getQueryData<AthleteSettings>(['settings']);
-      return api.put<AthleteSettings>('/api/settings', { ...current, ...patch });
-    },
+    // Send only what changed: the server merges, and echoing back its derived
+    // defaults (units, FTP from Strava) would pin them as if the user chose them.
+    mutationFn: (patch: Partial<AthleteSettings>) => api.put<AthleteSettings>('/api/settings', patch),
     onSuccess: (data) => {
       if (data && typeof data === 'object') qc.setQueryData(['settings'], data);
     },
