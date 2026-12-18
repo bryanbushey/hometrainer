@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Gulf Coast 70.3",
+    "date": "2027-05-09",
+    "sport": "triathlon",
+    "distanceM": 113000,
+    "targetTimeS": 18000,
+    "priority": "A"
+  },
+  {
+    "id": 2,
+    "name": "Rock n Roll Half",
+    "date": "2027-02-14",
+    "sport": "run",
+    "distanceM": 21097,
+    "targetTimeS": 5880,
+    "priority": "B"
+  },
+  {
+    "id": 3,
+    "name": "Turkey Trot 10k",
+    "date": "2026-11-26",
+    "sport": "run",
+    "distanceM": 10000,
+    "targetTimeS": 2580,
+    "priority": "C"
+  }
+]

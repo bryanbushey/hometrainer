@@ -1,0 +1,2258 @@
+[
+ {
+  "id": 1,
+  "date": "2026-11-02",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9000,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 2,
+  "date": "2026-11-03",
+  "sportGroup": "ride",
+  "title": "FTP ramp test",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "test",
+  "completedActivityId": 9001,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 3,
+  "date": "2026-11-04",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9002,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 4,
+  "date": "2026-11-04",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9003,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 5,
+  "date": "2026-11-05",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9004,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 6,
+  "date": "2026-11-07",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9005,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 7,
+  "date": "2026-11-07",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9006,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 8,
+  "date": "2026-11-08",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9007,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 9,
+  "date": "2026-11-09",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9008,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 10,
+  "date": "2026-11-10",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session",
+  "completedActivityId": 9009,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 11,
+  "date": "2026-11-10",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9010,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 12,
+  "date": "2026-11-11",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9011,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 13,
+  "date": "2026-11-11",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9012,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 14,
+  "date": "2026-11-12",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9013,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 15,
+  "date": "2026-11-14",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9014,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 16,
+  "date": "2026-11-14",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9015,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 17,
+  "date": "2026-11-15",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9016,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 18,
+  "date": "2026-11-16",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9017,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 19,
+  "date": "2026-11-17",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session",
+  "completedActivityId": 9018,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 20,
+  "date": "2026-11-17",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9019,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 21,
+  "date": "2026-11-18",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9020,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 22,
+  "date": "2026-11-18",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9021,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 23,
+  "date": "2026-11-19",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9022,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 24,
+  "date": "2026-11-21",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9023,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 25,
+  "date": "2026-11-21",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9024,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 26,
+  "date": "2026-11-22",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9025,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 27,
+  "date": "2026-11-23",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9026,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 28,
+  "date": "2026-11-24",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session",
+  "completedActivityId": 9027,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 29,
+  "date": "2026-11-24",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9028,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 30,
+  "date": "2026-11-25",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9029,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 31,
+  "date": "2026-11-25",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9030,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 32,
+  "date": "2026-11-26",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9031,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 33,
+  "date": "2026-11-28",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9032,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 34,
+  "date": "2026-11-28",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9033,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 35,
+  "date": "2026-11-29",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9034,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 36,
+  "date": "2026-11-30",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9035,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 37,
+  "date": "2026-12-01",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session",
+  "completedActivityId": 9036,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 38,
+  "date": "2026-12-01",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9037,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 39,
+  "date": "2026-12-02",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9038,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 40,
+  "date": "2026-12-02",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9039,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 41,
+  "date": "2026-12-03",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9040,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 42,
+  "date": "2026-12-05",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9041,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 43,
+  "date": "2026-12-05",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9042,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 44,
+  "date": "2026-12-06",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9043,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 45,
+  "date": "2026-12-07",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9044,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 46,
+  "date": "2026-12-08",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session",
+  "completedActivityId": 9045,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 47,
+  "date": "2026-12-08",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9046,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 48,
+  "date": "2026-12-09",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9047,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 49,
+  "date": "2026-12-09",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9048,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 50,
+  "date": "2026-12-10",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 51,
+  "date": "2026-12-12",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9049,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 52,
+  "date": "2026-12-12",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9050,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 53,
+  "date": "2026-12-13",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9051,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 54,
+  "date": "2026-12-14",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session",
+  "completedActivityId": 9052,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 55,
+  "date": "2026-12-15",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session",
+  "completedActivityId": 9053,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 56,
+  "date": "2026-12-15",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9054,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 57,
+  "date": "2026-12-16",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9055,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 58,
+  "date": "2026-12-16",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session",
+  "completedActivityId": 9056,
+  "matchedBy": "auto"
+ },
+ {
+  "id": 59,
+  "date": "2026-12-17",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 60,
+  "date": "2026-12-19",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 61,
+  "date": "2026-12-19",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 62,
+  "date": "2026-12-20",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 63,
+  "date": "2026-12-21",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 64,
+  "date": "2026-12-22",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 65,
+  "date": "2026-12-22",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 66,
+  "date": "2026-12-23",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 67,
+  "date": "2026-12-23",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 68,
+  "date": "2026-12-24",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 69,
+  "date": "2026-12-26",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 70,
+  "date": "2026-12-26",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 71,
+  "date": "2026-12-27",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 72,
+  "date": "2026-12-28",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 73,
+  "date": "2026-12-29",
+  "sportGroup": "ride",
+  "title": "FTP test",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "test"
+ },
+ {
+  "id": 74,
+  "date": "2026-12-30",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 75,
+  "date": "2026-12-30",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 76,
+  "date": "2026-12-31",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 77,
+  "date": "2027-01-02",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 78,
+  "date": "2027-01-02",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 79,
+  "date": "2027-01-03",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 80,
+  "date": "2027-01-04",
+  "sportGroup": "swim",
+  "title": "CSS test 400/200",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "test"
+ },
+ {
+  "id": 81,
+  "date": "2027-01-05",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 82,
+  "date": "2027-01-05",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 83,
+  "date": "2027-01-06",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 84,
+  "date": "2027-01-06",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 85,
+  "date": "2027-01-07",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 86,
+  "date": "2027-01-09",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 87,
+  "date": "2027-01-09",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 88,
+  "date": "2027-01-10",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 89,
+  "date": "2027-01-11",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 90,
+  "date": "2027-01-12",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 91,
+  "date": "2027-01-12",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 92,
+  "date": "2027-01-13",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 93,
+  "date": "2027-01-13",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 94,
+  "date": "2027-01-14",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 95,
+  "date": "2027-01-16",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 96,
+  "date": "2027-01-16",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 97,
+  "date": "2027-01-17",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 98,
+  "date": "2027-01-18",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 99,
+  "date": "2027-01-19",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 100,
+  "date": "2027-01-19",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 101,
+  "date": "2027-01-20",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 102,
+  "date": "2027-01-20",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 103,
+  "date": "2027-01-21",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 104,
+  "date": "2027-01-23",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 105,
+  "date": "2027-01-23",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 106,
+  "date": "2027-01-24",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 107,
+  "date": "2027-01-25",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 108,
+  "date": "2027-01-26",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 109,
+  "date": "2027-01-26",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 110,
+  "date": "2027-01-27",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 111,
+  "date": "2027-01-27",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 112,
+  "date": "2027-01-28",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 113,
+  "date": "2027-01-30",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 114,
+  "date": "2027-01-30",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 115,
+  "date": "2027-01-31",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 116,
+  "date": "2027-02-01",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 117,
+  "date": "2027-02-02",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 118,
+  "date": "2027-02-02",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 119,
+  "date": "2027-02-03",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 120,
+  "date": "2027-02-03",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 121,
+  "date": "2027-02-04",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 122,
+  "date": "2027-02-06",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 123,
+  "date": "2027-02-06",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 124,
+  "date": "2027-02-07",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 125,
+  "date": "2027-02-08",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 126,
+  "date": "2027-02-09",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 127,
+  "date": "2027-02-09",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 128,
+  "date": "2027-02-10",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 129,
+  "date": "2027-02-10",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 130,
+  "date": "2027-02-11",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 131,
+  "date": "2027-02-13",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 132,
+  "date": "2027-02-13",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 133,
+  "date": "2027-02-14",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 134,
+  "date": "2027-02-15",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 135,
+  "date": "2027-02-16",
+  "sportGroup": "run",
+  "title": "5k time trial",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "test"
+ },
+ {
+  "id": 136,
+  "date": "2027-02-17",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 137,
+  "date": "2027-02-17",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 138,
+  "date": "2027-02-18",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 139,
+  "date": "2027-02-20",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 140,
+  "date": "2027-02-20",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 141,
+  "date": "2027-02-21",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 142,
+  "date": "2027-02-22",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 143,
+  "date": "2027-02-23",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 144,
+  "date": "2027-02-23",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 145,
+  "date": "2027-02-24",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 146,
+  "date": "2027-02-24",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 147,
+  "date": "2027-02-25",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 148,
+  "date": "2027-02-27",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 149,
+  "date": "2027-02-27",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 150,
+  "date": "2027-02-28",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 151,
+  "date": "2027-03-01",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 152,
+  "date": "2027-03-02",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 153,
+  "date": "2027-03-02",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 154,
+  "date": "2027-03-03",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 155,
+  "date": "2027-03-03",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 156,
+  "date": "2027-03-04",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 157,
+  "date": "2027-03-06",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 158,
+  "date": "2027-03-06",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 159,
+  "date": "2027-03-07",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 160,
+  "date": "2027-03-08",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 161,
+  "date": "2027-03-09",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 162,
+  "date": "2027-03-09",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 163,
+  "date": "2027-03-10",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 164,
+  "date": "2027-03-10",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 165,
+  "date": "2027-03-11",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 166,
+  "date": "2027-03-13",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 167,
+  "date": "2027-03-13",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 168,
+  "date": "2027-03-14",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 169,
+  "date": "2027-03-15",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 170,
+  "date": "2027-03-16",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 171,
+  "date": "2027-03-16",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 172,
+  "date": "2027-03-17",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 173,
+  "date": "2027-03-17",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 174,
+  "date": "2027-03-18",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 175,
+  "date": "2027-03-20",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 176,
+  "date": "2027-03-20",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 177,
+  "date": "2027-03-21",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 178,
+  "date": "2027-03-22",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 179,
+  "date": "2027-03-23",
+  "sportGroup": "ride",
+  "title": "FTP test",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "test"
+ },
+ {
+  "id": 180,
+  "date": "2027-03-24",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 181,
+  "date": "2027-03-24",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 182,
+  "date": "2027-03-25",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 183,
+  "date": "2027-03-27",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 184,
+  "date": "2027-03-27",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 185,
+  "date": "2027-03-28",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 186,
+  "date": "2027-03-29",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 187,
+  "date": "2027-03-30",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 188,
+  "date": "2027-03-30",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 189,
+  "date": "2027-03-31",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 190,
+  "date": "2027-03-31",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 191,
+  "date": "2027-04-01",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 192,
+  "date": "2027-04-03",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 193,
+  "date": "2027-04-03",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 194,
+  "date": "2027-04-04",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 195,
+  "date": "2027-04-05",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 196,
+  "date": "2027-04-06",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 197,
+  "date": "2027-04-06",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 198,
+  "date": "2027-04-07",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 199,
+  "date": "2027-04-07",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 200,
+  "date": "2027-04-08",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 201,
+  "date": "2027-04-10",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 202,
+  "date": "2027-04-10",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 203,
+  "date": "2027-04-11",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 204,
+  "date": "2027-04-12",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 205,
+  "date": "2027-04-13",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 206,
+  "date": "2027-04-13",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 207,
+  "date": "2027-04-14",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 208,
+  "date": "2027-04-14",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 209,
+  "date": "2027-04-15",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 210,
+  "date": "2027-04-17",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 211,
+  "date": "2027-04-17",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 212,
+  "date": "2027-04-18",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 213,
+  "date": "2027-04-19",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 214,
+  "date": "2027-04-20",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 215,
+  "date": "2027-04-20",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 216,
+  "date": "2027-04-21",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 217,
+  "date": "2027-04-21",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 218,
+  "date": "2027-04-22",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 219,
+  "date": "2027-04-24",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 220,
+  "date": "2027-04-24",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 221,
+  "date": "2027-04-25",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 222,
+  "date": "2027-04-26",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 223,
+  "date": "2027-04-27",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 224,
+  "date": "2027-04-27",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 225,
+  "date": "2027-04-28",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 226,
+  "date": "2027-04-28",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 227,
+  "date": "2027-04-29",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 228,
+  "date": "2027-05-01",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 229,
+  "date": "2027-05-01",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 230,
+  "date": "2027-05-02",
+  "sportGroup": "run",
+  "title": "Sunday long run",
+  "plannedDurationS": 5400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 231,
+  "date": "2027-05-03",
+  "sportGroup": "swim",
+  "title": "CSS 10x100",
+  "plannedDurationS": 2700,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 232,
+  "date": "2027-05-04",
+  "sportGroup": "ride",
+  "title": "Zwift VO2 6x3",
+  "plannedDurationS": 3600,
+  "intensity": "hard",
+  "kind": "session"
+ },
+ {
+  "id": 233,
+  "date": "2027-05-04",
+  "sportGroup": "strength",
+  "title": "Strength A",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 234,
+  "date": "2027-05-05",
+  "sportGroup": "run",
+  "title": "Easy run",
+  "plannedDurationS": 2700,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 235,
+  "date": "2027-05-05",
+  "sportGroup": "swim",
+  "title": "Technique swim",
+  "plannedDurationS": 2400,
+  "intensity": "easy",
+  "kind": "session"
+ },
+ {
+  "id": 236,
+  "date": "2027-05-06",
+  "sportGroup": "ride",
+  "title": "Sweet spot 3x12",
+  "plannedDurationS": 4500,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 237,
+  "date": "2027-05-08",
+  "sportGroup": "ride",
+  "title": "Long ride",
+  "plannedDurationS": 10800,
+  "intensity": "moderate",
+  "kind": "session"
+ },
+ {
+  "id": 238,
+  "date": "2027-05-08",
+  "sportGroup": "run",
+  "title": "Brick run",
+  "plannedDurationS": 1200,
+  "intensity": "moderate",
+  "kind": "session"
+ }
+]

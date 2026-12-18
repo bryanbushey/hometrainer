@@ -158,6 +158,12 @@ export interface PlannedSession {
   plannedDurationS?: number;
   plannedDistanceM?: number;
   completedActivityId?: number;
+  /** Added by C3. 'test' sessions (FTP test, time trial) show as markers on the block timeline. */
+  kind?: 'session' | 'test';
+  /** Added by C3. How completedActivityId was set: picked by the user, or matched by date and sport. */
+  matchedBy?: 'manual' | 'auto';
+  /** Added by C3. Optional effort tag for the week grid. */
+  intensity?: 'easy' | 'moderate' | 'hard';
 }
 
 export interface SyncStatus {
