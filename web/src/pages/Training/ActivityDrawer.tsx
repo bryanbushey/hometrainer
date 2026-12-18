@@ -29,12 +29,12 @@ function rowsFrom(s: ActivityStreams, a: Activity, units: Units): { rows: Row[];
   for (let i = 0; i < n; i++) {
     const r: Row = { x: xIsDistance ? +(dist![i] / conv).toFixed(3) : +(time[i] / 60).toFixed(2) };
     if (hr) r.hr = hr[i];
-    if (vel && vel[i] > 0.5) {
+    if (vel && a.distanceM > 0 && vel[i] > 0.5) {
       if (a.sportGroup === 'ride') r.speed = Number(speed(vel[i], units));
       else r.pace = conv / vel[i] / 60; // minutes per unit
     }
     if (watts) r.watts = watts[i];
-    if (alt) r.alt = Math.round(units === 'imperial' ? alt[i] / 0.3048 : alt[i]);
+    if (alt && !a.trainer && a.distanceM > 0) r.alt = Math.round(units === 'imperial' ? alt[i] / 0.3048 : alt[i]);
     rows.push(r);
   }
   return { rows: thin(rows), xIsDistance };
