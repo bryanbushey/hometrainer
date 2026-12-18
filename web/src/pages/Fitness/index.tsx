@@ -4,9 +4,11 @@
  */
 import { useMemo, useState } from 'react';
 import type { ZoneDistribution } from '@hometrainer/shared';
-import { PageHeader } from '@/components';
-import { addDays, today, useEfficiency, useLoad, usePredictions, useRecords, useSettings, useZones } from '../Training/data';
-import { localDate, signed, type Units } from '../Training/format';
+import { ErrorCard, PageHeader } from '@/components';
+import { useEfficiency, useLoad, usePredictions, useRecords, useZones } from '@/lib/hooks';
+import { useUnits } from '@/lib/units';
+import { today } from '../Training/data';
+import { addDays, localDate, signed } from '../Training/format';
 import { EfficiencyCard, FormCard, LoadChartCard, PredictorCard, Vo2Card, ZonesCard, type RangeKey } from './cards';
 import { headline, rampRate, vo2Estimate } from './fitness';
 import '../Training/c2.css';
@@ -14,9 +16,8 @@ import '../Training/c2.css';
 const EYEBROW = new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
 
 export default function FitnessPage() {
-  const settings = useSettings();
-  const units: Units = settings.data?.units ?? 'metric';
-  const now = today(settings.sample);
+  const units = useUnits();
+  const now = today();
 
   const [range, setRange] = useState<RangeKey>('3m');
   const [effSport, setEffSport] = useState<'run' | 'ride'>('run');
@@ -46,8 +47,7 @@ export default function FitnessPage() {
   return (
     <div className="c2-page">
       <PageHeader eyebrow={`${EYEBROW.format(localDate(now))} · Estimated from training load`} headline={headline(ramp, last?.tsb)} meta={meta} />
-      {(settings.sample || load.sample) && <span className="c2-banner" role="status">Showing sample data. Connect Strava in Settings to see your own.</span>}
-      {load.error && <p className="c2-empty" role="alert">Couldn't load fitness data: {load.error}</p>}
+      {load.error && <ErrorCard error={load.error} />}
 
       <div className="c2-grid">
         <div className="c2-span-8">{load.data && <LoadChartCard load={series} range={range} onRange={setRange} />}</div>

@@ -1,0 +1,494 @@
+[
+  {
+    "weekStart": "2026-09-28",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 30885,
+        "movingTimeS": 10002,
+        "load": 170
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 97052,
+        "movingTimeS": 10953,
+        "load": 169
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 3759,
+        "movingTimeS": 4644,
+        "load": 60
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 3360,
+        "load": 23
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 9,
+      "distanceM": 131696,
+      "movingTimeS": 28959,
+      "load": 422
+    }
+  },
+  {
+    "weekStart": "2026-10-05",
+    "bySport": {
+      "run": {
+        "count": 2,
+        "distanceM": 26245,
+        "movingTimeS": 8214,
+        "load": 125
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 105631,
+        "movingTimeS": 11991,
+        "load": 191
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 4464,
+        "movingTimeS": 5359,
+        "load": 68
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 4670,
+        "load": 32
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 8,
+      "distanceM": 136340,
+      "movingTimeS": 30234,
+      "load": 416
+    }
+  },
+  {
+    "weekStart": "2026-10-12",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 35773,
+        "movingTimeS": 11381,
+        "load": 190
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 104245,
+        "movingTimeS": 12144,
+        "load": 195
+      },
+      "swim": {
+        "count": 1,
+        "distanceM": 2263,
+        "movingTimeS": 2705,
+        "load": 32
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 4890,
+        "load": 33
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 8,
+      "distanceM": 142281,
+      "movingTimeS": 31120,
+      "load": 450
+    }
+  },
+  {
+    "weekStart": "2026-10-19",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 26658,
+        "movingTimeS": 8537,
+        "load": 140
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 78208,
+        "movingTimeS": 9356,
+        "load": 154
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 3669,
+        "movingTimeS": 4507,
+        "load": 56
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 3972,
+        "load": 28
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 9,
+      "distanceM": 108535,
+      "movingTimeS": 26372,
+      "load": 378
+    }
+  },
+  {
+    "weekStart": "2026-10-26",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 31980,
+        "movingTimeS": 9805,
+        "load": 166
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 96882,
+        "movingTimeS": 11409,
+        "load": 178
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 3985,
+        "movingTimeS": 4834,
+        "load": 62
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 4174,
+        "load": 29
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 9,
+      "distanceM": 132847,
+      "movingTimeS": 30222,
+      "load": 435
+    }
+  },
+  {
+    "weekStart": "2026-11-02",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 35392,
+        "movingTimeS": 11234,
+        "load": 188
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 108463,
+        "movingTimeS": 12459,
+        "load": 202
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 4558,
+        "movingTimeS": 5616,
+        "load": 71
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 5217,
+        "load": 36
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 9,
+      "distanceM": 148413,
+      "movingTimeS": 34526,
+      "load": 497
+    }
+  },
+  {
+    "weekStart": "2026-11-09",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 37801,
+        "movingTimeS": 12294,
+        "load": 205
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 108626,
+        "movingTimeS": 12371,
+        "load": 199
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 4871,
+        "movingTimeS": 5943,
+        "load": 75
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 4857,
+        "load": 34
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 9,
+      "distanceM": 151298,
+      "movingTimeS": 35465,
+      "load": 513
+    }
+  },
+  {
+    "weekStart": "2026-11-16",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 26288,
+        "movingTimeS": 8405,
+        "load": 139
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 91583,
+        "movingTimeS": 10267,
+        "load": 169
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 4405,
+        "movingTimeS": 5268,
+        "load": 66
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 4109,
+        "load": 29
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 9,
+      "distanceM": 122276,
+      "movingTimeS": 28049,
+      "load": 403
+    }
+  },
+  {
+    "weekStart": "2026-11-23",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 34152,
+        "movingTimeS": 10671,
+        "load": 182
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 112399,
+        "movingTimeS": 12274,
+        "load": 191
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 4131,
+        "movingTimeS": 4859,
+        "load": 62
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 4274,
+        "load": 29
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 9,
+      "distanceM": 150682,
+      "movingTimeS": 32078,
+      "load": 464
+    }
+  },
+  {
+    "weekStart": "2026-11-30",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 37204,
+        "movingTimeS": 11830,
+        "load": 197
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 118067,
+        "movingTimeS": 13157,
+        "load": 213
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 5060,
+        "movingTimeS": 6095,
+        "load": 76
+      },
+      "strength": {
+        "count": 1,
+        "distanceM": 0,
+        "movingTimeS": 2501,
+        "load": 17
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 8,
+      "distanceM": 160331,
+      "movingTimeS": 33583,
+      "load": 503
+    }
+  },
+  {
+    "weekStart": "2026-12-07",
+    "bySport": {
+      "run": {
+        "count": 3,
+        "distanceM": 38995,
+        "movingTimeS": 12351,
+        "load": 208
+      },
+      "ride": {
+        "count": 2,
+        "distanceM": 129095,
+        "movingTimeS": 14130,
+        "load": 224
+      },
+      "swim": {
+        "count": 2,
+        "distanceM": 5083,
+        "movingTimeS": 6288,
+        "load": 80
+      },
+      "strength": {
+        "count": 2,
+        "distanceM": 0,
+        "movingTimeS": 5012,
+        "load": 35
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 9,
+      "distanceM": 173173,
+      "movingTimeS": 37781,
+      "load": 547
+    }
+  },
+  {
+    "weekStart": "2026-12-14",
+    "bySport": {
+      "run": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      },
+      "ride": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      },
+      "swim": {
+        "count": 1,
+        "distanceM": 2579,
+        "movingTimeS": 3203,
+        "load": 38
+      },
+      "strength": {
+        "count": 1,
+        "distanceM": 0,
+        "movingTimeS": 2618,
+        "load": 18
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 2,
+      "distanceM": 2579,
+      "movingTimeS": 5821,
+      "load": 56
+    }
+  }
+]

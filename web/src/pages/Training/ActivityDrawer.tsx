@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Area, AreaChart, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 import type { Activity, ActivityStreams } from '@hometrainer/shared';
 import { Button, RouteSketch, SportIcon } from '@/components';
-import { useStreams } from './data';
+import { useStreams } from '@/lib/hooks';
 import { SPORT_COLOR, sportTypeLabel } from './sports';
 import { clock, dayLabel, distance, distanceUnit, duration, effortFor, elevation, elevationUnit, pace, paceUnit, speed, speedUnit, timeOfDay, type Units } from './format';
 
@@ -55,7 +55,7 @@ function StreamChart({ rows, dataKey, name, color, unit, fmt, xLabel, invert, ar
   const pad = (hi - lo) * 0.15 || 1;
   const domain: [number, number] = [lo - pad, hi + pad];
   const tip = (
-    <Tooltip cursor={{ stroke: 'rgba(255,255,255,.35)' }} content={({ active, payload }) =>
+    <Tooltip cursor={{ stroke: 'var(--text-faint)' }} content={({ active, payload }) =>
       active && payload?.length ? <div className="c2-tip"><b>{fmt(Number(payload[0].value))} {unit}</b> · {xLabel(Number((payload[0].payload as Row).x))}</div> : null} />
   );
   const common = { data: rows, syncId: 'c2-activity', margin: { top: 4, right: 0, bottom: 0, left: 0 } };
@@ -77,7 +77,7 @@ function StreamChart({ rows, dataKey, name, color, unit, fmt, xLabel, invert, ar
 
 export function ActivityDrawer({ activity, units, onClose }: { activity: Activity; units: Units; onClose: () => void }) {
   const a = activity;
-  const streams = useStreams(a.hasStreams ? a.id : null);
+  const streams = useStreams(a.hasStreams ? a.id : undefined);
   const panel = useRef<HTMLDivElement>(null);
   const [opener] = useState(() => document.activeElement as HTMLElement | null);
 
@@ -113,7 +113,7 @@ export function ActivityDrawer({ activity, units, onClose }: { activity: Activit
       <div className="c2-drawer" role="dialog" aria-modal="true" aria-labelledby="c2-drawer-title" tabIndex={-1} ref={panel}>
         <div className="c2-drawer-head">
           <div style={{ display: 'flex', gap: 12, alignItems: 'center', minWidth: 0 }}>
-            <span className="c2-icon" style={{ color, width: 42, height: 42 }}><SportIcon group={a.sportGroup} size={22} /></span>
+            <SportIcon group={a.sportGroup} size={42} />
             <div style={{ minWidth: 0 }}>
               <h2 id="c2-drawer-title">{a.name}</h2>
               <div className="c2-sub">{dayLabel(a.startDateLocal)} · {timeOfDay(a.startDateLocal)} · {sportTypeLabel(a.sportType)}{a.trainer ? ' · indoor' : ''}</div>
@@ -131,9 +131,9 @@ export function ActivityDrawer({ activity, units, onClose }: { activity: Activit
 
         {a.summaryPolyline && <RouteSketch polyline={a.summaryPolyline} height={180} />}
 
-        {streams.loading && <p className="c2-empty">Loading streams…</p>}
+        {streams.isLoading && <p className="c2-empty">Loading streams…</p>}
         {!a.hasStreams && <p className="c2-empty">Detailed streams for this session haven't synced yet. They fill in newest first.</p>}
-        {streams.error && <p className="c2-empty">Couldn't load streams ({streams.error}).</p>}
+        {streams.error && <p className="c2-empty">Couldn't load streams ({streams.error.message}).</p>}
         {rows.length > 1 && (
           <div className="c2-stack">
             <StreamChart rows={rows} dataKey="hr" name="Heart rate" unit="bpm" color="var(--hr, #ff5a5f)" fmt={(v) => String(Math.round(v))} xLabel={xLabel} />

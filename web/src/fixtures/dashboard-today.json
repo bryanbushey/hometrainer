@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-15",
+  "readiness": {
+    "date": "2026-12-15",
+    "score": 57,
+    "label": "on track",
+    "headline": "Recovery is on track.",
+    "factors": [
+      {
+        "name": "Form (TSB)",
+        "value": "-9.1",
+        "impact": "neutral"
+      },
+      {
+        "name": "Ramp rate",
+        "value": "+0.6 / wk",
+        "impact": "up"
+      },
+      {
+        "name": "Monotony",
+        "value": "1.44",
+        "impact": "up"
+      },
+      {
+        "name": "Last hard session",
+        "value": "1 day ago",
+        "impact": "down"
+      }
+    ]
+  },
+  "form": {
+    "date": "2026-12-15",
+    "load": 18,
+    "ctl": 63.9,
+    "atl": 66.1,
+    "tsb": -9.1
+  },
+  "weekVolume": {
+    "weekStart": "2026-12-14",
+    "bySport": {
+      "run": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      },
+      "ride": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      },
+      "swim": {
+        "count": 1,
+        "distanceM": 2579,
+        "movingTimeS": 3203,
+        "load": 38
+      },
+      "strength": {
+        "count": 1,
+        "distanceM": 0,
+        "movingTimeS": 2618,
+        "load": 18
+      },
+      "other": {
+        "count": 0,
+        "distanceM": 0,
+        "movingTimeS": 0,
+        "load": 0
+      }
+    },
+    "total": {
+      "count": 2,
+      "distanceM": 2579,
+      "movingTimeS": 5821,
+      "load": 56
+    }
+  },
+  "last7Days": [
+    {
+      "date": "2026-12-09",
+      "load": 49,
+      "distanceM": 10475
+    },
+    {
+      "date": "2026-12-10",
+      "load": 112,
+      "distanceM": 12063
+    },
+    {
+      "date": "2026-12-11",
+      "load": 18,
+      "distanceM": 0
+    },
+    {
+      "date": "2026-12-12",
+      "load": 151,
+      "distanceM": 98079
+    },
+    {
+      "date": "2026-12-13",
+      "load": 90,
+      "distanceM": 19064
+    },
+    {
+      "date": "2026-12-14",
+      "load": 38,
+      "distanceM": 2579
+    },
+    {
+      "date": "2026-12-15",
+      "load": 18,
+      "distanceM": 0
+    }
+  ],
+  "latestActivity": {
+    "id": 16400000193,
+    "name": "Sunday long run",
+    "sportType": "Run",
+    "sportGroup": "run",
+    "startDate": "2026-12-13T12:30:00Z",
+    "startDateLocal": "2026-12-13T06:30:00Z",
+    "timezone": "(GMT-06:00) America/Chicago",
+    "distanceM": 19064,
+    "movingTimeS": 5770,
+    "elapsedTimeS": 5888,
+    "elevationGainM": 90,
+    "averageSpeedMps": 3.304,
+    "maxSpeedMps": 4.928,
+    "averageHr": 155,
+    "maxHr": 169,
+    "averageCadence": 88,
+    "sufferScore": 81,
+    "trainer": false,
+    "commute": false,
+    "gearId": "g101",
+    "summaryPolyline": "obwwD|xisQcI]kI~AgIfE{HrGkH|HcHhI_H|HgH~GyHbGsIlFkJhF}JvF}J|GeJpIyHjKmF`MqClNe@bOdA~NhDfNrFvL~G|JfHbIjGlGjEjFtB~ETfFiAdGwCnHmE|IeFbKyExKqD~KqBhKk@bJ\\rHvA~F`CvEpC`EhCfElBjFdAdH^rJCbMOjOIxPT~PlAxOrC~LbF|HnHvCnJ[~KoExLqJvLkNbL{PbKwQvIcQpHiOlGqLvFqInFwFnFoDtFeC~FyB`GmCxFyDhFoFfEiHbDwIzBsJzAyJfAgJjAgIdB_HxCuFbFuEtHmEhKuErMyFdOkHvOgJ`OeLhMwMlJwN|F}N|BmN?gMkBqK}DwIsFaHgGwF{FcF{EaFoDqFeCkGeBcHyAsHcBiHgCgG{DgE}FiB}HBuJvB{KbFgLrH{K|IyJ|IaIjHeGlEeEnAsC}@oBiEcBeIkByKgCaMoDwL}E}JiG{GmHcD",
+    "deviceName": "Garmin Forerunner 965",
+    "hasStreams": true,
+    "trainingLoad": 90,
+    "intensityFactor": 0.75
+  },
+  "latestActivityPolyline": "obwwD|xisQcI]kI~AgIfE{HrGkH|HcHhI_H|HgH~GyHbGsIlFkJhF}JvF}J|GeJpIyHjKmF`MqClNe@bOdA~NhDfNrFvL~G|JfHbIjGlGjEjFtB~ETfFiAdGwCnHmE|IeFbKyExKqD~KqBhKk@bJ\\rHvA~F`CvEpC`EhCfElBjFdAdH^rJCbMOjOIxPT~PlAxOrC~LbF|HnHvCnJ[~KoExLqJvLkNbL{PbKwQvIcQpHiOlGqLvFqInFwFnFoDtFeC~FyB`GmCxFyDhFoFfEiHbDwIzBsJzAyJfAgJjAgIdB_HxCuFbFuEtHmEhKuErMyFdOkHvOgJ`OeLhMwMlJwN|F}N|BmN?gMkBqK}DwIsFaHgGwF{FcF{EaFoDqFeCkGeBcHyAsHcBiHgCgG{DgE}FiB}HBuJvB{KbFgLrH{K|IyJ|IaIjHeGlEeEnAsC}@oBiEcBeIkByKgCaMoDwL}E}JiG{GmHcD",
+  "nextSession": {
+    "id": 2,
+    "date": "2026-12-15",
+    "sportGroup": "ride",
+    "title": "Zwift VO2 6x3",
+    "plannedDurationS": 3600
+  },
+  "nextRace": {
+    "id": 1,
+    "name": "Gulf Coast 70.3",
+    "date": "2027-05-09",
+    "sport": "triathlon",
+    "distanceM": 113000,
+    "targetTimeS": 17940,
+    "priority": "A",
+    "daysOut": 145
+  },
+  "streakDays": 11
+}

@@ -4,27 +4,22 @@
  */
 import { useCallback, useMemo, useState } from 'react';
 import type { Activity } from '@hometrainer/shared';
-import { PageHeader } from '@/components';
+import { ErrorCard, PageHeader } from '@/components';
 import { ActivityDrawer } from './ActivityDrawer';
 import { GearCard, LoadMixCard, RecordsCard, VolumeCard } from './cards';
+import { headlineFor } from './headline';
 import { SessionList } from './SessionList';
-import { addDays, today, useActivitiesSince, useGear, useRecords, useSettings, useWeekly } from './data';
-import { distance, distanceUnit, elevation, elevationUnit, hours, localDate, type Units } from './format';
+import { useGear, useRecords, useWeekly } from '@/lib/hooks';
+import { useUnits } from '@/lib/units';
+import { today, useActivitiesSince } from './data';
+import { addDays, distance, distanceUnit, elevation, elevationUnit, hours, localDate } from './format';
 import './c2.css';
-
-export function headlineFor(count: number): string {
-  if (count === 0) return '**No sessions** in the last 28 days.';
-  if (count === 1) return '**1 session.** Logged.';
-  return `**${count} sessions.** Every one logged.`;
-}
 
 const EYEBROW = new Intl.DateTimeFormat(undefined, { month: 'short', day: 'numeric' });
 
 export default function TrainingPage() {
-  const settings = useSettings();
-  const units: Units = settings.data?.units ?? 'metric';
-  const sample = settings.sample;
-  const now = today(sample);
+  const units = useUnits();
+  const now = today();
   const from28 = addDays(now, -27);
   const yearAgo = addDays(now, -365);
 
@@ -55,8 +50,7 @@ export default function TrainingPage() {
   return (
     <div className="c2-page">
       <PageHeader eyebrow={eyebrow} headline={acts.data ? headlineFor(last28.length) : '**Training** loading…'} meta={meta} />
-      {(sample || acts.sample) && <span className="c2-banner" role="status">Showing sample data. Connect Strava in Settings to see your own.</span>}
-      {acts.error && <p className="c2-empty" role="alert">Couldn't load activities: {acts.error}</p>}
+      {acts.error && <ErrorCard error={acts.error} />}
 
       <div className="c2-grid">
         <div className="c2-span-7 c2-col">

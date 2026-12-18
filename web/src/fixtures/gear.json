@@ -1,0 +1,23 @@
+[
+  {
+    "id": "g101",
+    "name": "Daily trainer",
+    "kind": "shoe",
+    "distanceM": 612000,
+    "retired": false
+  },
+  {
+    "id": "g102",
+    "name": "Race shoe",
+    "kind": "shoe",
+    "distanceM": 188000,
+    "retired": false
+  },
+  {
+    "id": "b201",
+    "name": "Tri bike",
+    "kind": "bike",
+    "distanceM": 4810000,
+    "retired": false
+  }
+]

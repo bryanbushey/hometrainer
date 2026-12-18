@@ -1,0 +1,17 @@
+{
+  "connected": true,
+  "athleteId": 98765432,
+  "lastSyncAt": "2026-12-15T13:05:00Z",
+  "state": "idle",
+  "backfill": {
+    "activitiesTotal": 196,
+    "activitiesSynced": 196,
+    "streamsPending": 0
+  },
+  "rateLimit": {
+    "shortUsed": 12,
+    "shortLimit": 100,
+    "dailyUsed": 140,
+    "dailyLimit": 1000
+  }
+}

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { Activity, SportGroup } from '@hometrainer/shared';
 import { GlassCard, Chip, SportIcon } from '@/components';
-import { SPORT_COLOR, SPORT_GROUPS, SPORT_LABEL, sportTypeLabel } from './sports';
+import { SPORT_GROUPS, SPORT_LABEL, sportTypeLabel } from './sports';
 import { dayLabel, distance, distanceUnit, duration, effortFor, timeOfDay, type Units } from './format';
 
 const PAGE = 12;
@@ -40,7 +40,7 @@ export function SessionList({ activities, units, onOpen, rangeLabel }: {
             return (
               <li key={a.id}>
                 <button className="c2-row" onClick={() => onOpen(a)} aria-label={`Open ${a.name}, ${dayLabel(a.startDateLocal)}`}>
-                  <span className="c2-icon" style={{ color: SPORT_COLOR[a.sportGroup] }}><SportIcon group={a.sportGroup} size={18} /></span>
+                  <SportIcon group={a.sportGroup} size={34} />
                   <span style={{ minWidth: 0 }}>
                     <div className="c2-title">{a.name}</div>
                     <div className="c2-sub">{dayLabel(a.startDateLocal)} · {timeOfDay(a.startDateLocal)} · {sportTypeLabel(a.sportType)}{a.deviceName ? ` · ${a.deviceName}` : ''}</div>

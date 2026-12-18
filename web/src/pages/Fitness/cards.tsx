@@ -47,8 +47,8 @@ export function LoadChartCard({ load, range, onRange }: { load: DailyLoad[]; ran
           <ComposedChart data={rows} margin={{ top: 8, right: 0, bottom: 0, left: 0 }}>
             <XAxis dataKey="date" tick={tick} tickLine={false} axisLine={false} tickFormatter={shortDate} minTickGap={48} />
             <YAxis hide domain={[(min: number) => Math.min(-10, Math.floor(min - 5)), (max: number) => Math.ceil(max + 5)]} />
-            <ReferenceLine y={0} stroke="rgba(255,255,255,.18)" strokeDasharray="3 4" />
-            <Tooltip cursor={{ stroke: 'rgba(255,255,255,.35)' }}
+            <ReferenceLine y={0} stroke="var(--text-faint)" strokeDasharray="3 4" />
+            <Tooltip cursor={{ stroke: 'var(--text-faint)' }}
               content={<ChartTip title={(p) => shortDate(String(p.date))} format={(v) => Math.round(v)} />} />
             <Area dataKey="tsb" name="Form" type="monotone" stroke="var(--accent, #5b6cff)" fill="var(--accent, #5b6cff)" fillOpacity={0.22} strokeWidth={1.2} dot={false} isAnimationActive={false} />
             <Line dataKey="atl" name="Fatigue" type="monotone" stroke="var(--fatigue, #ff8a8a)" strokeWidth={1.2} strokeOpacity={0.8} dot={false} isAnimationActive={false} />

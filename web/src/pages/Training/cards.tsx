@@ -18,25 +18,14 @@ export function LoadMixCard({ activities }: { activities: Activity[] }) {
     }
     const total = [...sums.values()].reduce((s, v) => s + v, 0);
     const segments = SPORT_GROUPS.filter((g) => (sums.get(g) ?? 0) > 0)
-      .map((g) => ({ label: SPORT_LABEL[g], value: sums.get(g)!, color: SPORT_COLOR[g], group: g }));
+      .map((g) => ({ label: SPORT_LABEL[g], value: sums.get(g)!, color: SPORT_COLOR[g] }));
     return { segments, total, byLoad: anyLoad };
   }, [activities]);
 
   return (
     <GlassCard label="Load mix" chip={<Chip>28 days</Chip>} source={byLoad ? 'Share of training load' : 'Share of moving time'}>
       {total === 0 ? <p className="c2-empty">No sessions in the last 28 days.</p> : (
-        <div style={{ display: 'grid', gridTemplateColumns: 'auto 1fr', gap: 16, alignItems: 'center' }}>
-          <Donut segments={segments} size={128} />
-          <ul className="c2-legend">
-            {segments.map((s) => (
-              <li key={s.label}>
-                <span className="c2-dot" style={{ background: s.color }} />
-                <span>{s.label}</span>
-                <span className="c2-num c2-muted">{Math.round((s.value / total) * 100)}%</span>
-              </li>
-            ))}
-          </ul>
-        </div>
+        <Donut segments={segments} size={132} />
       )}
     </GlassCard>
   );
@@ -103,7 +92,7 @@ export function VolumeCard({ weekly, activities, units }: { weekly: WeeklySummar
         <BarChart data={rows} margin={{ top: 4, right: 0, bottom: 0, left: 0 }} barCategoryGap="22%">
           <XAxis dataKey="label" tickLine={false} axisLine={false} interval="preserveStartEnd" minTickGap={18}
             tick={{ fill: 'var(--text-faint, rgba(255,255,255,.42))', fontSize: 10 }} />
-          <Tooltip cursor={{ fill: 'rgba(255,255,255,.06)' }}
+          <Tooltip cursor={{ fill: 'color-mix(in srgb, var(--text) 6%, transparent)' }}
             content={<ChartTip title={(p) => `${p.label} · ${fmt(p.total as number)} ${unit}`} format={(v) => `${fmt(v)} ${unit}`} />} />
           {groups.map((g, i) => (
             <Bar key={g} dataKey={g} name={SPORT_LABEL[g]} stackId="v" fill={SPORT_COLOR[g]}

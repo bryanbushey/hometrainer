@@ -1,0 +1,10 @@
+{
+  "maxHr": 188,
+  "restingHr": 47,
+  "lthr": 167,
+  "ftpWatts": 226,
+  "thresholdPaceSecPerKm": 265,
+  "swimCssSecPer100m": 127,
+  "theme": "glass",
+  "units": "imperial"
+}

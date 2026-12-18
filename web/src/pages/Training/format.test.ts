@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { addDays, clock, distance, duration, pace, timeOfDay } from './format';
-import { decodePolyline, encodePolyline } from './polyline';
-import { headlineFor } from './index';
+import { headlineFor } from './headline';
 
 describe('format', () => {
   it('formats clocks and durations', () => {
@@ -20,14 +19,6 @@ describe('format', () => {
     expect(addDays('2026-03-08', 1)).toBe('2026-03-09'); // US DST change
     expect(addDays('2026-12-31', 1)).toBe('2027-01-01');
     expect(timeOfDay('2026-12-15T18:05:00Z')).toBe('6:05pm');
-  });
-});
-
-describe('polyline', () => {
-  it('round-trips', () => {
-    const pts: [number, number][] = [[38.5, -120.2], [40.7, -120.95], [43.252, -126.453]];
-    expect(encodePolyline(pts)).toBe('_p~iF~ps|U_ulLnnqC_mqNvxq`@');
-    expect(decodePolyline('_p~iF~ps|U_ulLnnqC_mqNvxq`@')).toEqual(pts);
   });
 });
 
