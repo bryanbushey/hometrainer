@@ -1,0 +1,24 @@
+# docker compose -f docker/docker-compose.yml up -d   then open http://localhost:4100
+services:
+  hometrainer:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: hometrainer
+    restart: unless-stopped
+    # Bound to this computer only. Strava sign-in needs http://localhost:4100.
+    ports:
+      - "127.0.0.1:4100:4100"
+    env_file:
+      - path: ../.env
+        required: false
+    environment:
+      # These win over .env, which is written for running without Docker.
+      DATA_DIR: /data
+      HOST: 0.0.0.0
+      PORT: "4100"
+    volumes:
+      - hometrainer-data:/data
+
+volumes:
+  hometrainer-data:

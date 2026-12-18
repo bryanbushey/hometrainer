@@ -1,0 +1,70 @@
+name: Release
+
+# Push a tag like v0.1.0 to publish a ready-to-run Windows zip. Users unzip it, run
+# scripts\setup.bat (only checks Node.js and creates .env), then start.bat.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    # Built on Windows because node_modules includes platform-specific
+    # binaries (esbuild, used by tsx); this zip is for Windows x64.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22.13'
+
+      - name: Install, test and build
+        shell: bash
+        run: |
+          if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+          npm test --if-present
+          npm run build
+
+      - name: Assemble
+        id: pkg
+        shell: pwsh
+        run: |
+          $version = if ($env:GITHUB_REF_TYPE -eq 'tag') { $env:GITHUB_REF_NAME.TrimStart('v') } else { "$((Get-Content package.json -Raw | ConvertFrom-Json).version)-$($env:GITHUB_SHA.Substring(0,7))" }
+          $name = "hometrainer-$version-windows-x64"
+          npm prune --omit=dev --no-audit --no-fund
+          if ($LASTEXITCODE -ne 0) { throw 'npm prune failed' }
+          $out = Join-Path 'dist-release' $name
+          New-Item -ItemType Directory -Force $out | Out-Null
+          # Only what is needed to run. Copy-Item follows the workspace
+          # junctions in node_modules, so the zip has real folders.
+          $keep = 'package.json','package-lock.json','README.md','LICENSE','.env.example','node_modules','packages','scripts','docs','server/package.json','server/src','web/dist'
+          foreach ($p in $keep) {
+            if (Test-Path $p) {
+              $dest = Join-Path $out $p
+              New-Item -ItemType Directory -Force (Split-Path $dest -Parent) | Out-Null
+              Copy-Item $p $dest -Recurse -Force
+            }
+          }
+          Set-Content -Path (Join-Path $out '.release') -Value $version -NoNewline
+          $zip = "dist-release/$name.zip"
+          Compress-Archive -Path $out -DestinationPath $zip -CompressionLevel Optimal
+          (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower() + "  $name.zip" | Set-Content "$zip.sha256"
+          "name=$name" >> $env:GITHUB_OUTPUT
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.pkg.outputs.name }}
+          path: dist-release/${{ steps.pkg.outputs.name }}.zip*
+
+      - name: Publish GitHub release
+        if: github.ref_type == 'tag'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist-release/${{ steps.pkg.outputs.name }}.zip
+            dist-release/${{ steps.pkg.outputs.name }}.zip.sha256
+          generate_release_notes: true

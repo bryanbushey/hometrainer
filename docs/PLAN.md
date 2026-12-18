@@ -220,3 +220,4 @@ Wave 1 runs in parallel: A, B, C1, D. Wave 2 starts once C1's shell is merged (a
 
 ## Contract changes
 _Add a line per change to `packages/shared`: date, workstream, what changed._
+- 2026-12-18, D: added `SetupStatus`, `SetupCredentialsRequest`, `CredentialCheck`, `SetupCredentialsResult`, `SetupInfo` (all new types; `GET /api/setup/status` keeps `hasCredentials` and `connected` and adds optional fields).
