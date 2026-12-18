@@ -28,7 +28,7 @@ if (exec 3<>"/dev/tcp/127.0.0.1/$PORT") 2>/dev/null; then
 fi
 command -v node >/dev/null 2>&1 || { echo "Node.js not found. Run ./scripts/setup.sh first." >&2; exit 1; }
 [ -d node_modules/tsx ] || { echo "Not installed yet. Run ./scripts/setup.sh first." >&2; exit 1; }
-[ -f web/dist/index.html ] || { echo "Dashboard not built yet, building..."; npm run build; }
+[ ! -f web/package.json ] || [ -f web/dist/index.html ] || { echo "Dashboard not built yet, building..."; npm run build; }
 
 export NODE_ENV=production PORT
 echo "Starting Hometrainer on $URL (Ctrl+C to stop)"

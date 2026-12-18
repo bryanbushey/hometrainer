@@ -94,7 +94,7 @@ if (-not (Test-Path (Join-Path $Root 'node_modules\tsx'))) {
   Write-Host "Hometrainer is not installed yet. Run scripts\setup.bat first." -ForegroundColor Red
   exit 1
 }
-if (-not (Test-Path (Join-Path $Root 'web\dist\index.html'))) {
+if ((Test-Path (Join-Path $Root 'web\package.json')) -and -not (Test-Path (Join-Path $Root 'web\dist\index.html'))) {
   Write-Host "The dashboard is not built yet. Building now (run scripts\setup.bat if this fails)..."
   & $Npm run build
   if ($LASTEXITCODE -ne 0) { Write-Host "Build failed." -ForegroundColor Red; exit 1 }

@@ -11,9 +11,10 @@
  * Register without a prefix: app.register(setup, { dataDir, dbPath, isConnected }).
  * Every option is optional so the plugin also works when mounted bare.
  */
-import { createReadStream, promises as fs } from 'node:fs';
+import { createReadStream, readFileSync, promises as fs } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import type { FastifyInstance, FastifyReply, FastifyRequest } from 'fastify';
 import type {
   SetupCredentialsRequest,
@@ -47,6 +48,16 @@ export interface SetupPluginOptions {
   /** For tests: replaces the call to strava.com. */
   checkCredentials?: typeof checkStravaCredentials;
   [key: string]: unknown;
+}
+
+/** Version from the repo's root package.json (server/src/setup -> repo root). */
+function repoVersion(): string {
+  try {
+    const file = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..', 'package.json');
+    return String((JSON.parse(readFileSync(file, 'utf8')) as { version?: unknown }).version ?? 'dev');
+  } catch {
+    return 'dev';
+  }
 }
 
 const LOOPBACK = new Set(['127.0.0.1', '::1', '::ffff:127.0.0.1']);
@@ -98,7 +109,7 @@ export default async function setupPlugin(app: FastifyInstance, opts: SetupPlugi
   const dataDir = resolveDataDir(opts.dataDir);
   const dbPath = path.resolve(opts.dbPath ?? path.join(dataDir, 'hometrainer.sqlite'));
   const check = opts.checkCredentials ?? checkStravaCredentials;
-  const version = opts.version ?? process.env.npm_package_version ?? 'dev';
+  const version = opts.version ?? repoVersion();
 
   async function connected(): Promise<boolean> {
     const fn = opts.isConnected ?? opts.strava?.isConnected?.bind(opts.strava);
