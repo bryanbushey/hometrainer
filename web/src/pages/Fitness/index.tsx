@@ -1,13 +1,64 @@
-import { GlassCard, PageHeader } from '@/components';
+/**
+ * Fitness page (workstream C2): the reel's "Health" page rebuilt from what
+ * Strava can honestly give us. "Your fitness is building."
+ */
+import { useMemo, useState } from 'react';
+import type { ZoneDistribution } from '@hometrainer/shared';
+import { ErrorCard, PageHeader } from '@/components';
+import { useEfficiency, useLoad, usePredictions, useRecords, useZones } from '@/lib/hooks';
+import { useUnits } from '@/lib/units';
+import { today } from '../Training/data';
+import { addDays, localDate, signed } from '../Training/format';
+import { EfficiencyCard, FormCard, LoadChartCard, PredictorCard, Vo2Card, ZonesCard, type RangeKey } from './cards';
+import { headline, rampRate, vo2Estimate } from './fitness';
+import '../Training/c2.css';
 
-/** Placeholder. Workstream C2 owns this folder and replaces this file. */
+const EYEBROW = new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'short', day: 'numeric' });
+
 export default function FitnessPage() {
+  const units = useUnits();
+  const now = today();
+
+  const [range, setRange] = useState<RangeKey>('3m');
+  const [effSport, setEffSport] = useState<'run' | 'ride'>('run');
+  const [zoneKind, setZoneKind] = useState<ZoneDistribution['kind']>('heartrate');
+  const [zoneDays, setZoneDays] = useState(28);
+
+  // One year of daily load serves every range on the chart.
+  const load = useLoad(addDays(now, -365), now);
+  const records = useRecords();
+  const predictions = usePredictions();
+  const efficiency = useEfficiency(effSport, 26);
+  const zones = useZones(zoneKind, addDays(now, -zoneDays + 1), now);
+
+  const series = load.data ?? [];
+  const last = series.at(-1);
+  const ramp = rampRate(series);
+  const vo2 = useMemo(() => (records.data ? vo2Estimate(records.data, now) : null), [records.data, now]);
+
+  const meta = last ? [
+    `Fitness ${Math.round(last.ctl)}`,
+    `Fatigue ${Math.round(last.atl)}`,
+    `Form ${signed(last.tsb)}`,
+    ...(vo2 ? [`VO2 max ${vo2.value.toFixed(0)} (est.)`] : []),
+    ...(ramp !== null ? [`Ramp ${signed(ramp, 1)}/wk`] : []),
+  ] : undefined;
+
   return (
-    <div className="space-y-6">
-      <PageHeader headline="**Your fitness is** building." meta={['Coming soon']} />
-      <GlassCard label="Fitness" source="This page is being built.">
-        <p className="text-sm text-ink-muted">Nothing here yet.</p>
-      </GlassCard>
+    <div className="c2-page">
+      <PageHeader eyebrow={`${EYEBROW.format(localDate(now))} · Estimated from training load`} headline={headline(ramp, last?.tsb)} meta={meta} />
+      {load.error && <ErrorCard error={load.error} />}
+
+      <div className="c2-grid">
+        <div className="c2-span-8">{load.data && <LoadChartCard load={series} range={range} onRange={setRange} />}</div>
+        <div className="c2-span-4">{load.data && <FormCard load={series} />}</div>
+        <div className="c2-span-4">{records.data && <Vo2Card records={records.data} today={now} />}</div>
+        <div className="c2-span-4">{predictions.data && <PredictorCard predictions={predictions.data} units={units} />}</div>
+        <div className="c2-span-4">{efficiency.data && <EfficiencyCard data={efficiency.data} sport={effSport} onSport={setEffSport} />}</div>
+        <div className="c2-span-12">
+          <ZonesCard zones={zones.data} kind={zoneKind} onKind={setZoneKind} days={zoneDays} onDays={setZoneDays} today={now} />
+        </div>
+      </div>
     </div>
   );
 }
