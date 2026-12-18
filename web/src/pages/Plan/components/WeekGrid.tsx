@@ -91,7 +91,7 @@ function SessionTile(props: { s: PlannedSession; today: string; units: Units; on
   const status = sessionStatus(s, today);
   const detail = [
     s.plannedDurationS ? formatDuration(s.plannedDurationS, { short: true }) : null,
-    s.plannedDistanceM ? formatDistance(s.plannedDistanceM, units) : null,
+    s.plannedDistanceM ? formatDistance(s.plannedDistanceM, units, s.sportGroup) : null,
   ].filter(Boolean).join(' · ');
   return (
     <button

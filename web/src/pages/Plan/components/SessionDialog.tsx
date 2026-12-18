@@ -41,7 +41,7 @@ export function SessionDialog(props: { draft: SessionDraft | null; units: Units;
     setKind(draft.kind ?? 'session');
     setIntensity(draft.intensity ?? '');
     setDuration(draft.plannedDurationS ? formatDuration(draft.plannedDurationS) : '');
-    setDistance(draft.plannedDistanceM ? String(Math.round(toDistanceInput(draft.plannedDistanceM, units) * 10) / 10) : '');
+    setDistance(draft.plannedDistanceM ? String(Math.round(toDistanceInput(draft.plannedDistanceM, units, draft.sportGroup) * 10) / 10) : '');
     setDescription(draft.description ?? '');
     setLocalError(null);
     save.reset();
@@ -66,7 +66,7 @@ export function SessionDialog(props: { draft: SessionDraft | null; units: Units;
         kind,
         intensity: intensity || undefined,
         plannedDurationS: durS,
-        plannedDistanceM: dist != null ? Math.round(fromDistanceInput(dist, units)) : undefined,
+        plannedDistanceM: dist != null ? Math.round(fromDistanceInput(dist, units, sport)) : undefined,
         description: description.trim() || undefined,
       },
       { onSuccess: onClose },
@@ -108,7 +108,7 @@ export function SessionDialog(props: { draft: SessionDraft | null; units: Units;
         <Field label="Duration" hint="Minutes, or h:mm:ss">
           <input className={inputClass} value={duration} onChange={(e) => setDuration(e.target.value)} placeholder="1:00:00" inputMode="numeric" />
         </Field>
-        <Field label={`Distance (${distanceUnit(units)})`}>
+        <Field label={`Distance (${distanceUnit(units, sport)})`}>
           <input className={inputClass} value={distance} onChange={(e) => setDistance(e.target.value)} placeholder="Optional" inputMode="decimal" />
         </Field>
         <Field label="Effort">

@@ -30,6 +30,19 @@ export function paceFromDisplay(text: string, units: 'metric' | 'imperial'): num
   return units === 'imperial' ? Math.round((sec / KM_PER_MILE) * 10) / 10 : sec;
 }
 
+/** Swim CSS is stored per 100 m; imperial users see and type it per 100 yd. */
+const M_PER_YD = 0.9144;
+export function cssToDisplay(secPer100m: number | undefined, units: 'metric' | 'imperial'): string {
+  if (secPer100m == null) return '';
+  return formatMinSec(units === 'imperial' ? secPer100m * M_PER_YD : secPer100m);
+}
+
+export function cssFromDisplay(text: string, units: 'metric' | 'imperial'): number | undefined {
+  const sec = parseMinSec(text);
+  if (sec == null) return undefined;
+  return units === 'imperial' ? Math.round((sec / M_PER_YD) * 10) / 10 : sec;
+}
+
 export function formatBytes(bytes: number | undefined): string {
   if (bytes == null) return 'not created yet';
   if (bytes < 1024) return `${bytes} B`;

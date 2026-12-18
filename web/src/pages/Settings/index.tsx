@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import type { Athlete, AthleteSettings, SetupInfo, SetupStatus, SyncStatus, ThemeName } from '@hometrainer/shared';
 import { ApiError, appApi, setupApi } from '../Setup/api';
 import { Button, Card, Chip, Field, LinkButton, Notice, PageHeader, cx } from '../Setup/ui';
-import { formatBytes, formatMinSec, formatRelative, paceFromDisplay, paceToDisplay, parseIntOrUndefined, parseMinSec } from './format';
+import { cssFromDisplay, cssToDisplay, formatBytes, formatRelative, paceFromDisplay, paceToDisplay, parseIntOrUndefined } from './format';
 
 const THEMES: { id: ThemeName; label: string; hint: string }[] = [
   { id: 'glass', label: 'Glass', hint: 'Frosted cards over a landscape' },
@@ -248,7 +248,7 @@ function toForm(s: AthleteSettings) {
     lthr: s.lthr?.toString() ?? '',
     ftpWatts: s.ftpWatts?.toString() ?? '',
     pace: paceToDisplay(s.thresholdPaceSecPerKm, s.units),
-    css: formatMinSec(s.swimCssSecPer100m),
+    css: cssToDisplay(s.swimCssSecPer100m, s.units),
   };
 }
 
@@ -280,8 +280,8 @@ function ThresholdsCard(props: { settings: AthleteSettings; onSave: (s: AthleteS
     const ftpWatts = num('ftpWatts', 50, 600, 'FTP');
     const pace = form.pace.trim() ? paceFromDisplay(form.pace, units) : undefined;
     if (form.pace.trim() && pace === undefined) errs.pace = 'Type pace as minutes:seconds, for example 4:30.';
-    const css = form.css.trim() ? parseMinSec(form.css) : undefined;
-    if (form.css.trim() && css === undefined) errs.css = 'Type CSS as minutes:seconds per 100 m, for example 1:45.';
+    const css = form.css.trim() ? cssFromDisplay(form.css, units) : undefined;
+    if (form.css.trim() && css === undefined) errs.css = `Type CSS as minutes:seconds per 100 ${units === 'imperial' ? 'yd' : 'm'}, for example 1:45.`;
     if (maxHr && restingHr && restingHr >= maxHr) errs.restingHr = 'Resting HR must be lower than max HR.';
     if (maxHr && lthr && lthr >= maxHr) errs.lthr = 'Threshold HR must be lower than max HR.';
     setErrors(errs);
@@ -309,7 +309,7 @@ function ThresholdsCard(props: { settings: AthleteSettings; onSave: (s: AthleteS
           <Field label="Threshold HR" inputMode="numeric" placeholder="167" value={form.lthr} onChange={set('lthr')} error={errors.lthr} hint="LTHR, bpm" />
           <Field label="Bike FTP" inputMode="numeric" placeholder="226" value={form.ftpWatts} onChange={set('ftpWatts')} error={errors.ftpWatts} hint="watts" />
           <Field label="Run threshold pace" placeholder={units === 'imperial' ? '7:06' : '4:25'} value={form.pace} onChange={set('pace')} error={errors.pace} hint={units === 'imperial' ? 'min per mile' : 'min per km'} />
-          <Field label="Swim CSS" placeholder="2:07" value={form.css} onChange={set('css')} error={errors.css} hint="min per 100 m" />
+          <Field label="Swim CSS" placeholder={units === 'imperial' ? '1:56' : '2:07'} value={form.css} onChange={set('css')} error={errors.css} hint={units === 'imperial' ? 'min per 100 yd' : 'min per 100 m'} />
         </div>
         <p className="text-xs text-white/50">Leave a box empty to let Hometrainer use your Strava zones or estimate it from your activities.</p>
         {msg && <Notice tone={msg.tone}>{msg.text}</Notice>}

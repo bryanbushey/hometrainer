@@ -4,7 +4,7 @@ import type { Activity, ActivityStreams } from '@hometrainer/shared';
 import { Button, RouteSketch, SportIcon } from '@/components';
 import { useStreams } from '@/lib/hooks';
 import { SPORT_COLOR, sportTypeLabel } from './sports';
-import { clock, dayLabel, distance, distanceUnit, duration, effortFor, elevation, elevationUnit, pace, paceUnit, speed, speedUnit, timeOfDay, type Units } from './format';
+import { clock, dayLabel, distanceUnit, duration, effortFor, elevation, elevationUnit, paceUnit, speed, speedUnit, sportDistance, swimDistanceUnit, swimPaceUnit, timeOfDay, type Units } from './format';
 
 type Row = { x: number; hr?: number; pace?: number; speed?: number; watts?: number; alt?: number };
 
@@ -24,14 +24,17 @@ function rowsFrom(s: ActivityStreams, a: Activity, units: Units): { rows: Row[];
   const vel = s.velocity_smooth as number[] | undefined;
   const watts = s.watts as number[] | undefined;
   const alt = s.altitude as number[] | undefined;
-  const conv = units === 'imperial' ? 1609.344 : 1000;
+  const swim = a.sportGroup === 'swim';
+  // x axis: yd/m for swims, mi/km otherwise. Pace: per 100 yd/m for swims, per mi/km otherwise.
+  const conv = swim ? (units === 'imperial' ? 0.9144 : 1) : units === 'imperial' ? 1609.344 : 1000;
+  const paceDist = swim ? (units === 'imperial' ? 91.44 : 100) : conv;
   const rows: Row[] = [];
   for (let i = 0; i < n; i++) {
     const r: Row = { x: xIsDistance ? +(dist![i] / conv).toFixed(3) : +(time[i] / 60).toFixed(2) };
     if (hr) r.hr = hr[i];
     if (vel && a.distanceM > 0 && vel[i] > 0.5) {
       if (a.sportGroup === 'ride') r.speed = Number(speed(vel[i], units));
-      else r.pace = conv / vel[i] / 60; // minutes per unit
+      else r.pace = paceDist / vel[i] / 60; // minutes per unit (per 100 for swims)
     }
     if (watts) r.watts = watts[i];
     if (alt && !a.trainer && a.distanceM > 0) r.alt = Math.round(units === 'imperial' ? alt[i] / 0.3048 : alt[i]);
@@ -89,12 +92,13 @@ export function ActivityDrawer({ activity, units, onClose }: { activity: Activit
   }, [onClose, opener]);
 
   const { rows, xIsDistance } = useMemo(() => (streams.data ? rowsFrom(streams.data, a, units) : { rows: [], xIsDistance: false }), [streams.data, a, units]);
-  const xLabel = (x: number) => (xIsDistance ? `${x.toFixed(1)} ${distanceUnit(units)}` : `${Math.round(x)} min`);
+  const xLabel = (x: number) => (!xIsDistance ? `${Math.round(x)} min`
+    : a.sportGroup === 'swim' ? `${Math.round(x).toLocaleString()} ${swimDistanceUnit(units)}` : `${x.toFixed(1)} ${distanceUnit(units)}`);
   const eff = effortFor(a.sportGroup, a.averageSpeedMps, units);
   const color = SPORT_COLOR[a.sportGroup];
 
   const stats: [string, string, string?][] = [];
-  if (a.distanceM > 0) stats.push(['Distance', distance(a.distanceM, units, a.sportGroup === 'swim' ? 2 : 2), distanceUnit(units)]);
+  if (a.distanceM > 0) { const d = sportDistance(a.sportGroup, a.distanceM, units, 2); stats.push(['Distance', d.value, d.unit]); }
   stats.push(['Moving time', clock(a.movingTimeS)]);
   if (eff) stats.push([a.sportGroup === 'ride' ? 'Avg speed' : 'Avg pace', eff.value, eff.unit]);
   if (a.elevationGainM > 0) stats.push(['Elevation', elevation(a.elevationGainM, units), elevationUnit(units)]);
@@ -139,13 +143,13 @@ export function ActivityDrawer({ activity, units, onClose }: { activity: Activit
             <StreamChart rows={rows} dataKey="hr" name="Heart rate" unit="bpm" color="var(--hr, #ff5a5f)" fmt={(v) => String(Math.round(v))} xLabel={xLabel} />
             {a.sportGroup === 'ride'
               ? <StreamChart rows={rows} dataKey="speed" name="Speed" unit={speedUnit(units)} color={color} fmt={(v) => v.toFixed(1)} xLabel={xLabel} />
-              : <StreamChart rows={rows} dataKey="pace" name="Pace" unit={paceUnit(units)} color={color} fmt={mmss} xLabel={xLabel} invert />}
+              : <StreamChart rows={rows} dataKey="pace" name="Pace" unit={a.sportGroup === 'swim' ? swimPaceUnit(units) : paceUnit(units)} color={color} fmt={mmss} xLabel={xLabel} invert />}
             <StreamChart rows={rows} dataKey="watts" name="Power" unit="W" color="var(--power, #ffd166)" fmt={(v) => String(Math.round(v))} xLabel={xLabel} />
             <StreamChart rows={rows} dataKey="alt" name="Elevation" unit={elevationUnit(units)} color="var(--chart-muted, rgba(255,255,255,.55))" fmt={(v) => Math.round(v).toLocaleString()} xLabel={xLabel} area />
           </div>
         )}
         <div className="c2-faint c2-small">
-          {a.deviceName ? `Recorded on ${a.deviceName} · ` : ''}Strava{a.averageSpeedMps && a.sportGroup !== 'ride' ? ` · ${pace(a.averageSpeedMps, units)}${paceUnit(units)} average` : ''}
+          {a.deviceName ? `Recorded on ${a.deviceName} · ` : ''}Strava{eff && a.sportGroup !== 'ride' ? ` · ${eff.value}${eff.unit} average` : ''}
         </div>
       </div>
     </div>

@@ -15,6 +15,12 @@ export const distanceText = (m: number, units: Units, digits = 1) => {
   return `${d.value} ${d.unit}`;
 };
 
+/** Distance in the unit a sport uses: swims in yd (imperial) or m (metric), the rest in mi or km. */
+export function sportDistanceText(group: SportGroup, m: number, units: Units, digits = 1) {
+  if (group === 'swim') return `${Math.round(units === 'imperial' ? m / 0.9144 : m).toLocaleString()} ${units === 'imperial' ? 'yd' : 'm'}`;
+  return distanceText(m, units, digits);
+}
+
 export function elevation(m: number, units: Units) {
   return units === 'imperial' ? `${Math.round(m / M_PER_FT).toLocaleString()} ft` : `${Math.round(m).toLocaleString()} m`;
 }

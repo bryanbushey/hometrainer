@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { TodayView } from '@hometrainer/shared';
 import { Chip, GlassCard, SportIcon } from '@/components';
-import { addDays, distanceText, duration, localDate, sportLabel } from '@/lib/format';
+import { addDays, duration, localDate, sportDistanceText, sportLabel } from '@/lib/format';
 import { useUnits } from '@/lib/units';
 
 function dayName(date: string, today: string) {
@@ -23,7 +23,7 @@ export function NextSessionCard({ today, className }: { today: TodayView; classN
       </GlassCard>
     );
   }
-  const bits = [s.plannedDurationS ? duration(s.plannedDurationS) : undefined, s.plannedDistanceM ? distanceText(s.plannedDistanceM, units) : undefined].filter(Boolean);
+  const bits = [s.plannedDurationS ? duration(s.plannedDurationS) : undefined, s.plannedDistanceM ? sportDistanceText(s.sportGroup, s.plannedDistanceM, units) : undefined].filter(Boolean);
   return (
     <GlassCard label="Next session" chip={<Chip tone="accent">{dayName(s.date, today.date)}</Chip>} className={className}>
       <div className="flex items-start gap-3">

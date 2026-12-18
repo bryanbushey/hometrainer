@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import type { Activity, SportGroup } from '@hometrainer/shared';
 import { GlassCard, Chip, SportIcon } from '@/components';
 import { SPORT_GROUPS, SPORT_LABEL, sportTypeLabel } from './sports';
-import { dayLabel, distance, distanceUnit, duration, effortFor, timeOfDay, type Units } from './format';
+import { dayLabel, duration, effortFor, sportDistance, timeOfDay, type Units } from './format';
 
 const PAGE = 12;
 
@@ -46,7 +46,7 @@ export function SessionList({ activities, units, onOpen, rangeLabel }: {
                     <div className="c2-sub">{dayLabel(a.startDateLocal)} · {timeOfDay(a.startDateLocal)} · {sportTypeLabel(a.sportType)}{a.deviceName ? ` · ${a.deviceName}` : ''}</div>
                   </span>
                   <span className="c2-stat">
-                    {a.distanceM > 0 ? <>{distance(a.distanceM, units, a.sportGroup === 'swim' ? 2 : 1)} {distanceUnit(units)}</> : duration(a.movingTimeS)}
+                    {a.distanceM > 0 ? <>{Object.values(sportDistance(a.sportGroup, a.distanceM, units)).join(' ')}</> : duration(a.movingTimeS)}
                     <small>{a.distanceM > 0 ? duration(a.movingTimeS) : 'time'}</small>
                   </span>
                   <span className="c2-stat c2-hide-sm" style={{ minWidth: 72 }}>

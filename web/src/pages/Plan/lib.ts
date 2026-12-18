@@ -51,13 +51,32 @@ export function parseDuration(text: string): number | undefined {
 export type Units = 'metric' | 'imperial';
 const M_PER_MI = 1609.344;
 
-export function formatDistance(m: number, units: Units): string {
+const M_PER_YD = 0.9144;
+const isSwim = (group?: SportGroup) => group === 'swim';
+
+/** Swims use yards (imperial) or metres (metric); everything else miles or km. */
+export function formatDistance(m: number, units: Units, group?: SportGroup): string {
+  if (isSwim(group)) return `${Math.round(units === 'imperial' ? m / M_PER_YD : m).toLocaleString()} ${distanceUnit(units, group)}`;
   const v = units === 'imperial' ? m / M_PER_MI : m / 1000;
   return `${v >= 100 ? Math.round(v) : Math.round(v * 10) / 10} ${units === 'imperial' ? 'mi' : 'km'}`;
 }
-export const distanceUnit = (units: Units) => (units === 'imperial' ? 'mi' : 'km');
-export const toDistanceInput = (m: number, units: Units) => (units === 'imperial' ? m / M_PER_MI : m / 1000);
-export const fromDistanceInput = (v: number, units: Units) => (units === 'imperial' ? v * M_PER_MI : v * 1000);
+export const distanceUnit = (units: Units, group?: SportGroup) =>
+  isSwim(group) ? (units === 'imperial' ? 'yd' : 'm') : units === 'imperial' ? 'mi' : 'km';
+export const toDistanceInput = (m: number, units: Units, group?: SportGroup) =>
+  isSwim(group) ? (units === 'imperial' ? m / M_PER_YD : m) : units === 'imperial' ? m / M_PER_MI : m / 1000;
+export const fromDistanceInput = (v: number, units: Units, group?: SportGroup) =>
+  isSwim(group) ? (units === 'imperial' ? v * M_PER_YD : v) : units === 'imperial' ? v * M_PER_MI : v * 1000;
+
+/** Swim CSS is stored per 100 m; imperial athletes see and type it per 100 yd. */
+export const swimCssUnit = (units: Units) => (units === 'imperial' ? '/100 yd' : '/100 m');
+export function formatSwimCss(secPer100m: number, units: Units): string {
+  return formatDuration(Math.round(units === 'imperial' ? secPer100m * M_PER_YD : secPer100m));
+}
+export function parseSwimCss(text: string, units: Units): number | undefined {
+  const sec = parseDuration(text.includes(':') ? text : `${text}:00`);
+  if (!sec) return undefined;
+  return units === 'imperial' ? Math.round((sec / M_PER_YD) * 10) / 10 : sec;
+}
 
 /** Threshold pace from sec/km to "7:06" in the athlete's unit. */
 export function formatPace(secPerKm: number, units: Units): string {

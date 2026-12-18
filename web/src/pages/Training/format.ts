@@ -19,6 +19,18 @@ export function distance(m: number, units: Units, digits = 1): string {
 }
 export const distanceUnit = (units: Units) => (units === 'imperial' ? 'mi' : 'km');
 
+/** Swims are measured like pools: yards in imperial, metres in metric. */
+export function swimDistance(m: number, units: Units): string {
+  return Math.round(units === 'imperial' ? m / 0.9144 : m).toLocaleString();
+}
+export const swimDistanceUnit = (units: Units) => (units === 'imperial' ? 'yd' : 'm');
+
+/** Distance number and unit for one activity, in the unit that sport uses. */
+export function sportDistance(group: SportGroup, m: number, units: Units, digits = 1): { value: string; unit: string } {
+  if (group === 'swim') return { value: swimDistance(m, units), unit: swimDistanceUnit(units) };
+  return { value: distance(m, units, digits), unit: distanceUnit(units) };
+}
+
 export function elevation(m: number, units: Units): string {
   return Math.round(units === 'imperial' ? m / M_PER_FT : m).toLocaleString();
 }

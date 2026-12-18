@@ -2,7 +2,7 @@ import { useState } from 'react';
 import type { AthleteSettings } from '@hometrainer/shared';
 import { Button, Chip, GlassCard } from '@/components';
 import { useSaveSettings } from '../hooks';
-import { formatDuration, formatPace, paceUnit, parseDuration, parsePace, type Units } from '../lib';
+import { formatPace, formatSwimCss, paceUnit, parsePace, parseSwimCss, swimCssUnit, type Units } from '../lib';
 import { errorText, inputClass } from './Dialog';
 
 type Key = 'ftpWatts' | 'thresholdPaceSecPerKm' | 'lthr' | 'swimCssSecPer100m';
@@ -28,9 +28,9 @@ export function ZonesCard(props: { settings: AthleteSettings | undefined; units:
     {
       key: 'swimCssSecPer100m',
       label: 'Swim CSS',
-      value: settings?.swimCssSecPer100m ? formatDuration(settings.swimCssSecPer100m) : undefined,
-      unit: '/100 m',
-      placeholder: '2:07',
+      value: settings?.swimCssSecPer100m ? formatSwimCss(settings.swimCssSecPer100m, units) : undefined,
+      unit: swimCssUnit(units),
+      placeholder: units === 'imperial' ? '1:56' : '2:07',
     },
   ];
   const known = rows.filter((r) => r.value).length;
@@ -50,7 +50,7 @@ export function ZonesCard(props: { settings: AthleteSettings | undefined; units:
     if (draft.ftpWatts.trim()) out.ftpWatts = int(draft.ftpWatts, 50, 700);
     if (draft.lthr.trim()) out.lthr = int(draft.lthr, 80, 230);
     if (draft.thresholdPaceSecPerKm.trim()) out.thresholdPaceSecPerKm = parsePace(draft.thresholdPaceSecPerKm, units) ?? NaN;
-    if (draft.swimCssSecPer100m.trim()) out.swimCssSecPer100m = parseDuration(draft.swimCssSecPer100m.includes(':') ? draft.swimCssSecPer100m : `${draft.swimCssSecPer100m}:00`) ?? NaN;
+    if (draft.swimCssSecPer100m.trim()) out.swimCssSecPer100m = parseSwimCss(draft.swimCssSecPer100m, units) ?? NaN;
     const bad = Object.entries(out).find(([, v]) => Number.isNaN(v));
     if (bad) return setError(`Check ${rows.find((r) => r.key === bad[0])?.label}.`);
     if (!settings) return setError('Settings have not loaded yet.');
