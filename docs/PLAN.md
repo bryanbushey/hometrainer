@@ -214,7 +214,7 @@ Wave 1 runs in parallel: A, B, C1, D. Wave 2 starts once C1's shell is merged (a
 - Single-file Windows executable (Node SEA) and system-tray launcher.
 
 ## 6. Open questions for Bryan
-1. Is Strava-only for v1 right, with Health and Nutrition as later add-ons? (Assumed yes.)
+1. ~~Is Strava-only for v1 right?~~ Decided Dec 18 2026: yes, Strava only for v1. Health and Nutrition are later add-ons.
 2. Units default: imperial (the reel uses miles and lb)? (Assumed: follow the Strava account's preference.)
 3. Licence: MIT? (Assumed MIT so anyone can use it.)
 
