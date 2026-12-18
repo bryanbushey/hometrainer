@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "raceGoalId": 1,
+    "name": "Base",
+    "startDate": "2026-11-03",
+    "endDate": "2026-12-28",
+    "focus": "Aerobic volume, strength"
+  },
+  {
+    "id": 2,
+    "raceGoalId": 1,
+    "name": "Build 1",
+    "startDate": "2026-12-29",
+    "endDate": "2027-02-22",
+    "focus": "Threshold, bike FTP"
+  },
+  {
+    "id": 3,
+    "raceGoalId": 1,
+    "name": "Build 2",
+    "startDate": "2027-02-23",
+    "endDate": "2027-04-05",
+    "focus": "Race-specific bricks"
+  },
+  {
+    "id": 4,
+    "raceGoalId": 1,
+    "name": "Peak",
+    "startDate": "2027-04-06",
+    "endDate": "2027-04-26",
+    "focus": "Race simulation"
+  },
+  {
+    "id": 5,
+    "raceGoalId": 1,
+    "name": "Taper",
+    "startDate": "2027-04-27",
+    "endDate": "2027-05-09",
+    "focus": "Freshen up"
+  }
+]

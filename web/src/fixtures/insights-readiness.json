@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-15",
+  "score": 57,
+  "label": "on track",
+  "headline": "Recovery is on track.",
+  "factors": [
+    {
+      "name": "Form (TSB)",
+      "value": "-9.1",
+      "impact": "neutral"
+    },
+    {
+      "name": "Ramp rate",
+      "value": "+0.6 / wk",
+      "impact": "up"
+    },
+    {
+      "name": "Monotony",
+      "value": "1.44",
+      "impact": "up"
+    },
+    {
+      "name": "Last hard session",
+      "value": "1 day ago",
+      "impact": "down"
+    }
+  ]
+}

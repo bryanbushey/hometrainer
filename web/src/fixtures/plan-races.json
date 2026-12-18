@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "Gulf Coast 70.3",
+    "date": "2027-05-09",
+    "sport": "triathlon",
+    "distanceM": 113000,
+    "targetTimeS": 17940,
+    "priority": "A"
+  }
+]
