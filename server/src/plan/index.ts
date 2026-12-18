@@ -110,16 +110,18 @@ function parseId(raw: unknown): number {
   return id;
 }
 
-const notFound = (reply: FastifyReply, what: string) => reply.code(404).send({ error: `${what} not found` });
+/** Both keys: `message` is what the web api client shows, `error` for curl users. */
+const fail = (msg: string) => ({ error: msg, message: msg });
+const notFound = (reply: FastifyReply, what: string) => reply.code(404).send(fail(`${what} not found`));
 
 export default async function planPlugin(app: FastifyInstance, opts: PlanPluginOptions): Promise<void> {
   migratePlan(opts.db);
   const repo = new PlanRepo(opts.db);
 
   app.setErrorHandler((err, _req, reply) => {
-    if (err instanceof BadRequest) return reply.code(400).send({ error: err.message });
+    if (err instanceof BadRequest) return reply.code(400).send(fail(err.message));
     app.log.error(err);
-    return reply.code(500).send({ error: 'Something went wrong in the race plan.' });
+    return reply.code(500).send(fail('Something went wrong in the race plan.'));
   });
 
   // Races
