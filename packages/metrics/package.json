@@ -1,0 +1,22 @@
+{
+  "name": "@hometrainer/metrics",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Pure training metric functions (load, fitness/fatigue/form, readiness, zones, records, predictions, efficiency).",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@hometrainer/shared": "0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}
